@@ -6,18 +6,42 @@
     <Name>Incidents_Cube.database</Name>
     <FullPath>Incidents_Cube.database</FullPath>
   </Database>
+  <Cubes>
+    <ProjectItem>
+      <Name>Cube_Incidents.cube</Name>
+      <FullPath>Cube_Incidents.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cube_Incidents.partitions</Name>
+          <FullPath>Cube_Incidents.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+  </Cubes>
   <Dimensions>
     <ProjectItem>
-      <Name>Dim Temps.dim</Name>
-      <FullPath>Dim Temps.dim</FullPath>
+      <Name>Temps.dim</Name>
+      <FullPath>Temps.dim</FullPath>
     </ProjectItem>
     <ProjectItem>
-      <Name>Dim Site.dim</Name>
-      <FullPath>Dim Site.dim</FullPath>
+      <Name>Site.dim</Name>
+      <FullPath>Site.dim</FullPath>
     </ProjectItem>
     <ProjectItem>
-      <Name>Dim Categorie.dim</Name>
-      <FullPath>Dim Categorie.dim</FullPath>
+      <Name>Categorie.dim</Name>
+      <FullPath>Categorie.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Etat.dim</Name>
+      <FullPath>Etat.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Gravite.dim</Name>
+      <FullPath>Gravite.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Equipement.dim</Name>
+      <FullPath>Equipement.dim</FullPath>
     </ProjectItem>
   </Dimensions>
   <DataSources>

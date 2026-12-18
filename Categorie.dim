@@ -1,6 +1,6 @@
-﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="6b8bafab-4835-4b27-9689-ced3b54bf4ce" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="5e5586c2-dcba-4f43-ba2b-d14a0be351be" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
   <ID>Dim Categorie</ID>
-  <Name>Dim Categorie</Name>
+  <Name>Categorie</Name>
   <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
   <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
   <Annotations>
@@ -68,39 +68,39 @@
   </Annotations>
   <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
   <State>Unprocessed</State>
-  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="c7db1a91-2a70-43d6-8691-135a8b2c5a72">
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="78db1a29-6871-4bdc-8fe5-5cced9173fcc">
     <DataSourceViewID>Vue_Incidents</DataSourceViewID>
   </Source>
-  <ErrorConfiguration dwd:design-time-name="b7ab5f5e-fd78-44d6-a40e-df0f91b67683">
+  <ErrorConfiguration dwd:design-time-name="813ba81b-e365-4dce-925e-b3d70b4e2cb0">
     <KeyNotFound>ReportAndStop</KeyNotFound>
     <KeyDuplicate>ReportAndStop</KeyDuplicate>
     <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
   </ErrorConfiguration>
   <CurrentStorageMode>Molap</CurrentStorageMode>
   <Attributes>
-    <Attribute dwd:design-time-name="f9471433-08c9-4a5c-a0f6-cec592c332fd">
+    <Attribute dwd:design-time-name="043b95d4-e0b5-4fc2-8d31-c714db19c5ce">
       <ID>Id Categorie</ID>
       <Name>Id Categorie</Name>
       <Usage>Key</Usage>
       <KeyColumns>
-        <KeyColumn dwd:design-time-name="77848c5c-3bae-4f72-8ab0-ccb8d096e1d9">
+        <KeyColumn dwd:design-time-name="98d52c7e-8e39-4a6d-a601-84a682519d50">
           <DataType>Integer</DataType>
-          <Source xsi:type="ColumnBinding" dwd:design-time-name="b2c39ffa-300e-45c2-b474-c3e70bda9aea">
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2d8c1d70-a12d-4717-b9b7-60375d35342d">
             <TableID>dbo_Dim_Categorie</TableID>
             <ColumnID>id_categorie</ColumnID>
           </Source>
         </KeyColumn>
       </KeyColumns>
-      <NameColumn dwd:design-time-name="5cbcd3f1-81e2-44f4-afcc-30abdb949b3a">
+      <NameColumn dwd:design-time-name="63b52cf7-3a43-4d30-9cb9-8b7cfad07768">
         <DataType>WChar</DataType>
         <DataSize>50</DataSize>
-        <Source xsi:type="ColumnBinding" dwd:design-time-name="2c9bf068-833e-469b-a2ed-90e680011721">
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="b7c1caac-7acb-47f7-aa4a-906ef8a77702">
           <TableID>dbo_Dim_Categorie</TableID>
           <ColumnID>nom_categorie</ColumnID>
         </Source>
       </NameColumn>
       <AttributeRelationships>
-        <AttributeRelationship dwd:design-time-name="30a87bcc-e297-4cbe-90ae-2ea43e085bac">
+        <AttributeRelationship dwd:design-time-name="a9789d93-3324-4712-803f-31d3a70f12de">
           <AttributeID>Nom Categorie</AttributeID>
           <Name>Nom Categorie</Name>
         </AttributeRelationship>
@@ -109,14 +109,14 @@
       <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
       <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
     </Attribute>
-    <Attribute dwd:design-time-name="50f164d9-8890-4ae4-bd6a-09a365986b63">
+    <Attribute dwd:design-time-name="9ff2088e-feea-4ac4-9a58-687210b4da2b">
       <ID>Nom Categorie</ID>
       <Name>Nom Categorie</Name>
       <KeyColumns>
-        <KeyColumn dwd:design-time-name="d69cd99c-65d1-4bda-86cb-dbcfd6e70aed">
+        <KeyColumn dwd:design-time-name="f60c8995-7ec8-4477-a310-bb3011b9e294">
           <DataType>WChar</DataType>
           <DataSize>50</DataSize>
-          <Source xsi:type="ColumnBinding" dwd:design-time-name="76f34659-dbd6-4df6-8a6e-504252440cb6">
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="13d5bd7d-919b-4ca6-bc87-5fffffe0ed40">
             <TableID>dbo_Dim_Categorie</TableID>
             <ColumnID>nom_categorie</ColumnID>
           </Source>

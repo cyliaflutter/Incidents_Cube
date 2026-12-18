@@ -3,7 +3,7 @@
     <Configuration>
       <Name>Development</Name>
       <Options>
-        <TargetServer>localhost</TargetServer>
+        <TargetServer>HOUDA\MYSQLSERVER</TargetServer>
         <TargetDatabase>Incidents_Cube</TargetDatabase>
         <StartObject>
           <ObjectId></ObjectId>

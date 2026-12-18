@@ -1,0 +1,96 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>Incidents_Cube</Database>
+    <Server>HOUDA\MYSQLSERVER</Server>
+    <ConnectionString>Data Source=HOUDA\MYSQLSERVER;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>Default</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>zbbnrZXI+6dt2jNQGkZSByeuV6Y=12/18/2026 11:50:53 AM12/18/2026 11:47:49 AM</TimeStamp>
+        <ID>
+          <String>Incidents_DW</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>aQtqhjlIqNV91OtSEWi05MpZ1lE=12/18/2026 11:47:49 AM12/18/2026 11:47:49 AM</TimeStamp>
+        <ID>
+          <String>Vue_Incidents</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>O1j0/3pGErBAFyJFvdY18SpUZt8=12/18/2026 12:14:19 PM12/18/2026 11:47:49 AM</TimeStamp>
+        <ID>
+          <String>Dim Temps</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>xxfFs7Gg9o9Ro2+Bpl9IQDIghs0=12/18/2026 12:14:35 PM12/18/2026 11:47:49 AM</TimeStamp>
+        <ID>
+          <String>Dim Site</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>sao7C9Iv2eu8+uFFvE6ZE0GKDUY=12/18/2026 12:14:43 PM12/18/2026 11:47:49 AM</TimeStamp>
+        <ID>
+          <String>Dim Categorie</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>pXiMaLO5wsPChwfv2z8arktrvUM=12/18/2026 12:14:56 PM12/18/2026 11:47:49 AM</TimeStamp>
+        <ID>
+          <String>Dim Etat</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>gvCgL4nJzWAbxft8s7F09gowo3k=12/18/2026 12:15:04 PM12/18/2026 11:47:49 AM</TimeStamp>
+        <ID>
+          <String>Dim Gravite</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>qoJyWPZe/6L2FytRaLZqxWrpNZg=12/18/2026 12:15:14 PM12/18/2026 11:47:49 AM</TimeStamp>
+        <ID>
+          <String>Dim Equipement</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>gD1ZBsegsnyvLpXHMWYu1pctUzE=12/18/2026 12:30:30 PM12/18/2026 11:47:49 AMA1SNqvm21GIydjyBDubp06hoxug=12/18/2026 11:47:49 AM12/18/2026 11:47:49 AM</TimeStamp>
+        <ID>
+          <String>Cube_Incidents</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>kCItMTH7eN4EQqpueOGEuQ/abZI=12/18/2026 11:47:49 AM12/18/2026 11:47:49 AM</TimeStamp>
+      <ID>
+        <String>Incidents_Cube</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2026-12-18T11:30:41.583333Z</LastDeployed>
+</DeploymentSnapshot>
