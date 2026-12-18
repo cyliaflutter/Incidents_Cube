@@ -1,4 +1,4 @@
-﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="0e4ae68a-b482-4bdf-964c-aab4b988289e" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="33175ada-d99b-42a2-9a0a-de52afc9db9a" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
   <ID>Cube_Incidents</ID>
   <Name>Cube_Incidents</Name>
   <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
@@ -8,7 +8,7 @@
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
       <Value>
         <dds xmlns="">
-          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="38" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2963" scrolltop="-10292" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="70" x="17674" y="10848" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="38" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1018" scrolltop="-1612" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="70" x="20862" y="10848" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
             <font>
               <ddsxmlobjectstreamwrapper binary="0100000090019e330100065461686f6d61" />
             </font>
@@ -322,11 +322,11 @@
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
-      <Value>-2963</Value>
+      <Value>-1018</Value>
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
-      <Value>-10292</Value>
+      <Value>-1612</Value>
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
@@ -344,177 +344,177 @@
   <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
   <State>Unprocessed</State>
   <Dimensions>
-    <Dimension dwd:design-time-name="7c0b20ec-ed50-488d-876c-5d6d7402cdf6">
+    <Dimension dwd:design-time-name="a409ddf9-537d-4b9d-9df9-2ccacd32a79c">
       <ID>Dim Equipement</ID>
       <Name>Equipement</Name>
       <DimensionID>Dim Equipement</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="99c056eb-c220-4ac2-9e41-b88a34b0a909">
+        <Attribute dwd:design-time-name="3962660f-11c0-4554-a652-43edae5e6233">
           <AttributeID>Id Equipement</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="c0eec8b1-3991-4463-b9d5-f00d2b985a22">
+        <Attribute dwd:design-time-name="205357ce-cccf-4190-8d3a-bcfdb2b4bd0b">
           <AttributeID>Type Equipement</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="bf1fff07-649f-42f0-8a80-4ed270564852">
+        <Hierarchy dwd:design-time-name="34a3cf83-f0fe-44cb-9e66-a5f73061da93">
           <HierarchyID>Hiérarchie</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
-    <Dimension dwd:design-time-name="0db2c67c-6a27-4077-a9e5-89800216fd03">
+    <Dimension dwd:design-time-name="76b829e3-623f-4479-af8e-ef8ed8bb5046">
       <ID>Id Date Cloture</ID>
       <Name>Date Cloture</Name>
       <DimensionID>Dim Temps</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="0a3b37dd-5be2-4be7-8fd9-20cd3d3341b9">
+        <Attribute dwd:design-time-name="c0355a1c-b063-4eb3-9d97-6ee244c02e3f">
           <AttributeID>Id Date</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="ff0c2935-9d26-449a-a38c-01eb6daec64d">
+        <Attribute dwd:design-time-name="af330c05-0d60-44de-8175-c7dfcfb52d37">
           <AttributeID>Annee</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="c5ead2fe-1e72-451b-acce-3932184946b4">
+        <Attribute dwd:design-time-name="897d7879-5964-4489-8e7b-abdfa9b09506">
           <AttributeID>Mois Key</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="5b776f61-4d9a-44dd-b03c-7115c2b14eb8">
+        <Attribute dwd:design-time-name="f2313960-bac4-41c3-b8ef-8da5ce27ff84">
           <AttributeID>Libelle Mois</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="9d753b33-8060-4488-8db3-4cee6856338c">
+        <Attribute dwd:design-time-name="bc9a9565-7094-40ba-a3f6-48fc55a87144">
           <AttributeID>Libelle Jour</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="c0706b51-e560-45ad-b8f5-3731d88c1c48">
+        <Hierarchy dwd:design-time-name="2ada0ba5-dfab-4884-8f0e-be2b9c52a7eb">
           <HierarchyID>Hiérarchie</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
-    <Dimension dwd:design-time-name="68f03db2-39ba-4593-9895-5bcce2ca438a">
+    <Dimension dwd:design-time-name="9d8f3a1f-4b6c-4a72-8b01-5a0c1f2d4fff">
       <ID>Id Date Detection</ID>
       <Name>Date Detection</Name>
       <DimensionID>Dim Temps</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="852956c5-a3fa-4a62-b136-401cd42c6a04">
+        <Attribute dwd:design-time-name="dfb0d04f-5909-4bf0-8e23-7a64eb03cae8">
           <AttributeID>Id Date</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="59029dfa-b106-4df0-b18e-7600c9f923e9">
+        <Attribute dwd:design-time-name="4d5aabe4-27bd-4c70-961d-b2116d863501">
           <AttributeID>Annee</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="0b74e6a0-750e-43da-891e-6b1ffa59eb94">
+        <Attribute dwd:design-time-name="60b923de-752e-4bdc-b63e-67e04baa3e88">
           <AttributeID>Mois Key</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="db2cad21-e215-41b3-9b7c-102a3d91ac8d">
+        <Attribute dwd:design-time-name="ca88031c-b55e-4acc-bf18-10cc26545646">
           <AttributeID>Libelle Mois</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="b6b9f90c-d702-4711-8d03-78342477656a">
+        <Attribute dwd:design-time-name="330f09bb-f425-4160-9db2-57fe3ad6083d">
           <AttributeID>Libelle Jour</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="38cdf37a-b362-4698-9dc4-ed7a319c5891">
+        <Hierarchy dwd:design-time-name="6402e425-8df3-417d-ac98-0d6a306b9f01">
           <HierarchyID>Hiérarchie</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
-    <Dimension dwd:design-time-name="abf74cb6-8692-47c7-9991-784a1e7a90e9">
+    <Dimension dwd:design-time-name="3519a5f8-6c2d-48e7-84a3-632acc52a3af">
       <ID>Dim Categorie</ID>
       <Name>Categorie</Name>
       <DimensionID>Dim Categorie</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="ad5933e1-4c72-4870-a5ed-858afcda1632">
+        <Attribute dwd:design-time-name="a315bf16-0347-459a-aeb7-f81dabac1537">
           <AttributeID>Id Categorie</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="f9004cf3-65d5-4114-80f0-a71233fce45c">
+        <Attribute dwd:design-time-name="458b041a-85ef-4695-a096-d1272dcbef7e">
           <AttributeID>Nom Categorie</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
-    <Dimension dwd:design-time-name="4dca3bfd-026a-4057-9bc6-faaa8325ba74">
+    <Dimension dwd:design-time-name="904d1e1b-feba-4885-92d5-85372e62795a">
       <ID>Dim Site</ID>
       <Name>Site</Name>
       <DimensionID>Dim Site</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="1f4a1825-0bd4-4854-b2f3-55ab7281428b">
+        <Attribute dwd:design-time-name="95da23e0-ead1-46cf-8492-578206e5d847">
           <AttributeID>Id Site</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="ab6c7762-3eb9-4a9c-b5b8-3adceb6dfc09">
+        <Attribute dwd:design-time-name="7d7a122a-fa77-460f-87d1-5117d18158b1">
           <AttributeID>Nom Site</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="694011d2-311e-446b-b5bf-1f6a23006789">
+        <Attribute dwd:design-time-name="568b8c14-3900-4d7b-81be-9bc2cdc66978">
           <AttributeID>Type Site</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="c0b45451-2ac6-4959-904e-3c0f6f6f7098">
+        <Attribute dwd:design-time-name="7389d4ab-ac0c-4ae3-8657-adcb77709b7d">
           <AttributeID>Adresse</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="4fcecde2-0112-498b-aad8-119567d629f2">
+        <Attribute dwd:design-time-name="aaab82f2-a151-4897-ad10-7bbd3bc5ed9e">
           <AttributeID>Code Commune</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="68f1210d-51bc-483f-871b-e6e51b3c08c1">
+        <Attribute dwd:design-time-name="910a0c8b-7a2f-49ad-b50d-97299a774b3e">
           <AttributeID>Commune</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="2244cb24-91e6-449d-92a6-67a5da1a08e5">
+        <Attribute dwd:design-time-name="c90274e6-e5ac-4016-8149-05fc86f11521">
           <AttributeID>Code Wilaya</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="16f78d82-ae7a-4550-b406-dd05a2eb217e">
+        <Attribute dwd:design-time-name="ff237ca2-1664-4d6f-9538-9823a0e8c1af">
           <AttributeID>Wilaya</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="55660ecc-2605-4d86-98a1-b091e5f64ea7">
+        <Hierarchy dwd:design-time-name="aecb5679-b799-44bd-850f-0d11fa065f9f">
           <HierarchyID>Hiérarchie</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
-    <Dimension dwd:design-time-name="1ecac72a-c677-445c-b6a7-04c28bf4a4fe">
+    <Dimension dwd:design-time-name="58f14b6c-5de5-442b-a2b0-15278aebba0f">
       <ID>Dim Gravite</ID>
       <Name>Gravite</Name>
       <DimensionID>Dim Gravite</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="8cc86703-c760-4036-8d4f-4c4f093b1179">
+        <Attribute dwd:design-time-name="143c02aa-3216-4182-b7b1-bebc6de91118">
           <AttributeID>Id Gravite</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
-    <Dimension dwd:design-time-name="d2f09d99-8f0b-464c-9dd5-f1e4a0be5c12">
+    <Dimension dwd:design-time-name="eaa735fd-8176-4102-82d9-a719a7451d68">
       <ID>Dim Etat</ID>
       <Name>Etat</Name>
       <DimensionID>Dim Etat</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="c9594fcd-0ea5-415d-9012-15d078e26702">
+        <Attribute dwd:design-time-name="1eec86e3-278b-4d97-bbe7-4b42b3567b5d">
           <AttributeID>Id Etat</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
-    <Dimension dwd:design-time-name="20fd8126-d975-427a-8695-ab324a1f759b">
+    <Dimension dwd:design-time-name="78e5bc99-f337-4597-91d1-233b2b761de6">
       <ID>Dim Temps</ID>
       <Name>Temps</Name>
       <DimensionID>Dim Temps</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="0e629df4-bb64-40b1-a47d-c3ef52d5726b">
+        <Attribute dwd:design-time-name="083bf5d8-78e0-4c2a-87b8-2a117ea7d4b3">
           <AttributeID>Id Date</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="ab15dcae-bb77-43c8-8909-a4fd9a895c7c">
+        <Attribute dwd:design-time-name="58710bd1-8846-4340-a22b-455eb3aa3b27">
           <AttributeID>Annee</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="b7fdcad5-de6c-4bea-a8bf-786798a448a6">
+        <Attribute dwd:design-time-name="95eeae8e-145a-489f-ac69-bc1ef4a70c66">
           <AttributeID>Mois Key</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="a70b19bf-67b5-4a4c-9c25-25b3eb15391c">
+        <Attribute dwd:design-time-name="e34d82e1-bde7-4fa8-9023-22fcf411db55">
           <AttributeID>Libelle Mois</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="eb1cf56c-0aa3-49bb-b477-bbe7545285ec">
+        <Attribute dwd:design-time-name="c839e1e6-44c2-4683-953a-04ffa6e94b0a">
           <AttributeID>Libelle Jour</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="fc02420c-d69e-4eb7-b4a2-e2a5fc697469">
+        <Hierarchy dwd:design-time-name="4fe0fc6a-2632-4248-aad0-382bdf55d728">
           <HierarchyID>Hiérarchie</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
   </Dimensions>
   <MeasureGroups>
-    <MeasureGroup dwd:design-time-name="1b36f954-313c-47eb-bd12-678c3da729f9">
+    <MeasureGroup dwd:design-time-name="502a971e-0ffe-4f09-9828-a60130f8dd91">
       <ID>Fait Incident</ID>
       <Name>Incidents</Name>
       <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
@@ -522,24 +522,24 @@
       <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
       <State>Unprocessed</State>
       <Measures>
-        <Measure dwd:design-time-name="73b08f31-78d0-4ab9-a9b1-0ba3473a8574">
+        <Measure dwd:design-time-name="1b117f38-0d3e-4239-a8ee-269c2a3a5b57">
           <ID>Delai Resolution Min</ID>
           <Name>Délai de résolution min</Name>
-          <Source dwd:design-time-name="405c4054-894c-40ff-8679-bc6f519c8681">
+          <Source dwd:design-time-name="89eed747-5315-4beb-b8fe-47989522bb3f">
             <DataType>Integer</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="b5967e0b-c281-4f27-aa8e-4e4fdd0e24d8">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="1bc77799-abfd-4416-9daf-a706fedecf33">
               <TableID>dbo_Fait_Incident</TableID>
               <ColumnID>delai_resolution_min</ColumnID>
             </Source>
           </Source>
           <FormatString>#,##0</FormatString>
         </Measure>
-        <Measure dwd:design-time-name="d20a7318-b096-4b52-9239-e877bcc3fdb9">
+        <Measure dwd:design-time-name="82cbdd32-a296-47b5-a4cf-ce5e37a72e91">
           <ID>Nombre Incident</ID>
           <Name>Nombre incidents</Name>
-          <Source dwd:design-time-name="52a9235a-2978-49c5-973b-b0f29ca71500">
+          <Source dwd:design-time-name="3271497e-2907-4463-a0f5-5f579fcf7594">
             <DataType>UnsignedInt</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="57e7bbc3-5613-4998-8b0c-357b9c52abc6">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="139fe7cd-1830-45eb-a271-f2463b43b309">
               <TableID>dbo_Fait_Incident</TableID>
               <ColumnID>nombre_incident</ColumnID>
             </Source>
@@ -550,15 +550,15 @@
       <StorageMode>Molap</StorageMode>
       <ProcessingMode>Regular</ProcessingMode>
       <Dimensions>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="1fef1fb2-8819-46bf-9b1c-6bcf5317d30b">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="0bfbde21-25d6-403b-9d1f-64cdb4f36bf7">
           <CubeDimensionID>Dim Equipement</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="70275721-d496-4290-b897-cc0717cc1f17">
+            <Attribute dwd:design-time-name="98dadc7a-b958-426e-b43f-9a1456f4ae05">
               <AttributeID>Id Equipement</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="568639a0-7c86-46dd-aeff-16fc138d3e67">
+                <KeyColumn dwd:design-time-name="cf22d031-1cb3-45d3-9124-ef77e2f8c20a">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="b36d23cc-c63b-4fa6-bd75-dbedd441ed22">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="fb2f667c-f392-4c88-aaa2-0b9846169a17">
                     <TableID>dbo_Fait_Incident</TableID>
                     <ColumnID>id_equipement</ColumnID>
                   </Source>
@@ -568,16 +568,16 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="393d0bb2-c4c3-41fb-af86-188bae0363ff">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="e8eceecc-7572-43e4-a347-97fdde0c6e52">
           <CubeDimensionID>Id Date Cloture</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="dc98744b-659d-48ed-ba0e-782268f19ee5">
+            <Attribute dwd:design-time-name="333c2b3c-5eb4-41e6-b060-3cc3a1816e3a">
               <AttributeID>Id Date</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="4bee5797-162d-4740-ab48-7598ba098904">
+                <KeyColumn dwd:design-time-name="67afa164-95a6-4d43-9899-ae36e576716f">
                   <DataType>Integer</DataType>
                   <NullProcessing>UnknownMember</NullProcessing>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="ee486c16-0954-443e-b368-74ec4ab01d95">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="f07d1709-4b48-44ec-b792-0c1b7350f66c">
                     <TableID>dbo_Fait_Incident</TableID>
                     <ColumnID>id_date_cloture</ColumnID>
                   </Source>
@@ -587,15 +587,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="bea41e72-83fe-4a05-833b-117326db99f7">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="c41294d1-fcc8-4d53-bffc-a683d5a3450a">
           <CubeDimensionID>Id Date Detection</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="55f24fe5-8662-434b-8f64-27fc8931d354">
+            <Attribute dwd:design-time-name="729e7401-6b67-44c2-960e-c24ed783f5ed">
               <AttributeID>Id Date</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="ed76be67-6a76-4c0a-8ba0-930828aa93c8">
+                <KeyColumn dwd:design-time-name="84e41199-b457-4463-8893-5ccb6333bc1e">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="5d3d0ee3-86c1-4f80-bf44-2414447432f1">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="69db8eb6-2b0e-44e7-8b62-c07069e9af7b">
                     <TableID>dbo_Fait_Incident</TableID>
                     <ColumnID>id_date_detection</ColumnID>
                   </Source>
@@ -605,15 +605,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="a428cdbc-6326-4fd8-9e11-ea538a0998f9">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="7dadd9d1-8466-4779-9381-78dcbd6ae052">
           <CubeDimensionID>Dim Categorie</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="ad2dcadf-24a3-48a7-b103-e1bc6a2aac10">
+            <Attribute dwd:design-time-name="3a7b1fda-68a0-455a-8db3-d1ed66e2a65f">
               <AttributeID>Id Categorie</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="56bb4678-0016-4f93-8fad-ef25c0502ed2">
+                <KeyColumn dwd:design-time-name="ee3f911c-0ffb-49e1-80dc-80b5156f6c8a">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="0d0c31fe-9d70-4209-833e-e5ac30e0e106">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="3448726e-f601-4bc9-bcf6-99154c7f4517">
                     <TableID>dbo_Fait_Incident</TableID>
                     <ColumnID>id_categorie</ColumnID>
                   </Source>
@@ -623,15 +623,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="8b201989-0d10-4f3d-a7d3-63260f6f2694">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="3d1611d3-5a22-4099-9222-33d334dec909">
           <CubeDimensionID>Dim Site</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="80d4781c-cf4a-45c8-904a-4d1fbf070f8d">
+            <Attribute dwd:design-time-name="ab20122c-10a0-4e9e-beed-3932ed122c14">
               <AttributeID>Id Site</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="83ab056a-0ab6-46a1-9048-4ef23ecd808a">
+                <KeyColumn dwd:design-time-name="4ebc7a3b-1de5-4e8f-a509-16c4d7e372d3">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="7a1f7672-0a89-40c8-bfce-1c5a36a4ab2d">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="be58741e-b2ef-4273-99ba-e93245be9b6d">
                     <TableID>dbo_Fait_Incident</TableID>
                     <ColumnID>id_site</ColumnID>
                   </Source>
@@ -641,16 +641,16 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="a4268448-89e6-44fa-a734-12b5d4e6a59c">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="4fac957f-419c-422b-a37d-6a71b60dc783">
           <CubeDimensionID>Dim Gravite</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="03c3099d-81a0-46d6-8045-85610ec06775">
+            <Attribute dwd:design-time-name="7f27e093-e47e-4ae4-ac6c-c2334d6f462a">
               <AttributeID>Id Gravite</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="e984fbca-2f6c-4645-8fc3-f265f667a753">
+                <KeyColumn dwd:design-time-name="78480b45-49a4-4c51-a146-150a8e90b8dc">
                   <DataType>Integer</DataType>
                   <NullProcessing>UnknownMember</NullProcessing>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="618bd5d8-9e1c-45b1-9837-6577f1f91d29">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="b8576332-b14a-4fd5-bae7-af8d053d2e9c">
                     <TableID>dbo_Fait_Incident</TableID>
                     <ColumnID>id_gravite_int</ColumnID>
                   </Source>
@@ -660,16 +660,16 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="e7b1eaee-c823-42cc-8658-bc5a24fd9c9d">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="81ddccd8-c4d0-4904-a86d-052c304f890f">
           <CubeDimensionID>Dim Etat</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="f5632a45-a22c-4d3b-9f76-457909875d94">
+            <Attribute dwd:design-time-name="c9ad2e94-64ac-49f1-a69a-36304cf4f972">
               <AttributeID>Id Etat</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="0c3151c8-a1a5-486e-a8a4-b2701a382132">
+                <KeyColumn dwd:design-time-name="acaff329-5a68-4bdc-85b4-e097be921f13">
                   <DataType>Integer</DataType>
                   <NullProcessing>UnknownMember</NullProcessing>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="ed0b8a92-1b27-448a-b974-c14954760e9a">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="5c6e92aa-d2a9-4888-a18a-c12f4b318b3d">
                     <TableID>dbo_Fait_Incident</TableID>
                     <ColumnID>id_etat_int</ColumnID>
                   </Source>
@@ -682,7 +682,7 @@
       </Dimensions>
       <Partitions />
     </MeasureGroup>
-    <MeasureGroup dwd:design-time-name="ec36f9eb-7b6d-4883-a87a-1e358212ca7b">
+    <MeasureGroup dwd:design-time-name="59dafd1f-eb7f-435d-9a49-e6c67cfc37d8">
       <ID>Fait Satisfaction</ID>
       <Name>Satisfaction</Name>
       <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
@@ -690,36 +690,36 @@
       <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
       <State>Unprocessed</State>
       <Measures>
-        <Measure dwd:design-time-name="c13123d5-82fa-4b07-bcc3-52de3f9c76f9">
+        <Measure dwd:design-time-name="9e39abf2-59a2-4766-8511-0f3933f79659">
           <ID>Note Satisfaction</ID>
           <Name>Note de satisfaction</Name>
-          <Source dwd:design-time-name="1200f2db-1da3-4d3d-8d37-743fbc7dd8ce">
+          <Source dwd:design-time-name="75e06091-ce59-4635-a1e5-1bb24076ddc4">
             <DataType>UnsignedInt</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="4b03df06-ed22-44b2-9347-643f74eac371">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="77b2274a-c907-4c83-9d42-4e04fc7d8430">
               <TableID>dbo_Fait_Satisfaction</TableID>
               <ColumnID>note_satisfaction</ColumnID>
             </Source>
           </Source>
           <FormatString>#,##0</FormatString>
         </Measure>
-        <Measure dwd:design-time-name="e86b00ff-cb29-4202-9bd0-a90e63253ae9">
+        <Measure dwd:design-time-name="8c160023-7787-4021-a4de-f2436842c1bb">
           <ID>Nombre Enquete</ID>
           <Name>Nombre enquêtes</Name>
-          <Source dwd:design-time-name="73fb3f66-f7ea-449c-95ad-cbae46271bf3">
+          <Source dwd:design-time-name="f15525a3-a5df-4bf7-a58d-a4d659bdac9b">
             <DataType>UnsignedInt</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="1c25cc2c-8b45-444e-b17b-2608cbb8debb">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="a02d16a7-d579-471c-8c5b-1267d17fea19">
               <TableID>dbo_Fait_Satisfaction</TableID>
               <ColumnID>nombre_enquete</ColumnID>
             </Source>
           </Source>
           <FormatString>#,##0</FormatString>
         </Measure>
-        <Measure dwd:design-time-name="83afa05a-b869-4aea-b2fb-9176f6d7c91e">
+        <Measure dwd:design-time-name="4bfd5891-54ea-4779-b4c3-38e081dc511d">
           <ID>Delai Rappel Min</ID>
           <Name>Délai de rappel min</Name>
-          <Source dwd:design-time-name="1ffd5b7e-abed-4cbe-b5d6-0bd1b1ab9fda">
+          <Source dwd:design-time-name="83bb2dc9-c124-4ef0-8f8b-973ac6e2fa25">
             <DataType>Integer</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="8c5ecf40-8c7e-4682-8e9f-4bc8c4450ba5">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="5933a8f5-3f37-4253-8787-be068fb7c8cc">
               <TableID>dbo_Fait_Satisfaction</TableID>
               <ColumnID>delai_rappel_min</ColumnID>
             </Source>
@@ -730,15 +730,15 @@
       <StorageMode>Molap</StorageMode>
       <ProcessingMode>Regular</ProcessingMode>
       <Dimensions>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="d611d8d1-1fcf-4002-be3b-1d0563d2fb74">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="260fe9db-6103-43fa-95d1-94b78bacaebe">
           <CubeDimensionID>Dim Temps</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="ed06c25f-487a-4770-846c-c0f06afccbf3">
+            <Attribute dwd:design-time-name="0f2783bc-a2b1-4f42-941a-b66608042db7">
               <AttributeID>Id Date</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="449ba065-e702-4a23-8fcb-39e159db407c">
+                <KeyColumn dwd:design-time-name="081986f6-f14f-4e9c-aa37-59ff4148620f">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="f018e00d-6da7-4906-a833-dbd95b273fa8">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="fffbd1be-5508-4bbe-95a5-21ffa831ff77">
                     <TableID>dbo_Fait_Satisfaction</TableID>
                     <ColumnID>id_date</ColumnID>
                   </Source>
@@ -748,15 +748,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="e1a7d43e-4900-45cc-9ebd-c6a5576176fc">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="35c0b878-15d0-4367-9d40-0474a8677b5e">
           <CubeDimensionID>Dim Categorie</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="7d5a0c90-e15c-4a28-827f-2872c53a2125">
+            <Attribute dwd:design-time-name="2e268ad5-4c7d-419d-852b-3f0a2ef19dda">
               <AttributeID>Id Categorie</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="18120264-3a19-4d64-9597-c744265a663d">
+                <KeyColumn dwd:design-time-name="2294db82-2fb1-4ea7-a719-4c6c933e8aeb">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="207035cf-8e41-4a6d-88af-d552b0176570">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="a544df2b-1ea1-4b59-8708-8f718811615a">
                     <TableID>dbo_Fait_Satisfaction</TableID>
                     <ColumnID>id_categorie</ColumnID>
                   </Source>
@@ -766,15 +766,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="52c19712-6072-4087-b36f-9651ff1a1bb4">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="b299501c-08a8-4ee3-ad98-d2d2daf6e7aa">
           <CubeDimensionID>Dim Site</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="2176fdba-97eb-4864-89a7-d8875ff5c6ff">
+            <Attribute dwd:design-time-name="173ebbd9-bb7d-48f4-abe7-d18dccb81e82">
               <AttributeID>Id Site</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="fdf0d0db-597b-4b52-bbf0-d613e13e9886">
+                <KeyColumn dwd:design-time-name="d59f8b0a-fd0d-4b5f-afb0-e062c5ed0045">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="24e99bfb-2fd0-4d01-bd69-a3009ff58474">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="a33f7fa8-c530-4858-ba11-2e3005318a7b">
                     <TableID>dbo_Fait_Satisfaction</TableID>
                     <ColumnID>id_site</ColumnID>
                   </Source>
@@ -788,11 +788,11 @@
       <Partitions />
     </MeasureGroup>
   </MeasureGroups>
-  <Source dwd:design-time-name="9113a76a-ba10-4596-b61c-97e483246b1e">
+  <Source dwd:design-time-name="862b8772-e219-45fe-b44f-2fe327d9a875">
     <DataSourceViewID>Vue_Incidents</DataSourceViewID>
   </Source>
   <MdxScripts>
-    <MdxScript dwd:design-time-name="1c86e62a-4906-4a08-9526-78496b946af7">
+    <MdxScript dwd:design-time-name="7b447fa3-fb4e-46f0-86b3-9690ec0f0be1">
       <ID>MdxScript</ID>
       <Name>MdxScript</Name>
       <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
@@ -804,7 +804,7 @@ The CALCULATE command controls the aggregation of leaf cells in the cube.
 If the CALCULATE command is deleted or modified, the data within the cube is affected.
 You should edit this command only if you manually specify how the cube is aggregated.
 */
-CALCULATE [Measures].[Délai de résolution min][Date Cloture].[Libelle Jour]; </Text>
+CALCULATE</Text>
         </Command>
       </Commands>
     </MdxScript>
