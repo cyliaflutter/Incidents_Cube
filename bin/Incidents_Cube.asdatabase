@@ -21,9 +21,9 @@
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
           <Value>
             <dds xmlns="">
-              <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1652" scrolltop="-4159" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="7303" y="12425" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+              <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1652" scrolltop="-4159" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="6760" y="16748" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
                 <font>
-                  <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+                  <ddsxmlobjectstreamwrapper binary="0100000090019e330100065461686f6d61" />
                 </font>
                 <mouseicon>
                   <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
@@ -32,7 +32,7 @@
               <layoutmanager>
                 <ddsxmlobj />
               </layoutmanager>
-              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Temps" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3048" height="4106" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Temps" left="20" top="0" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="3048" height="4106" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobjectstreaminitwrapper binary="000e0000e80b00000a100000" />
                 </control>
@@ -86,8 +86,6 @@
                 <Shape Id="Id Date" Expanded="false">
                   <Attributes>
                     <Attribute Id="Id Date" />
-                    <Attribute Id="Libelle Jour" />
-                    <Attribute Id="Libelle Mois" />
                   </Attributes>
                   <Position x="20" y="20" />
                 </Shape>
@@ -123,7 +121,7 @@
       <Attributes>
         <Attribute>
           <ID>Id Date</ID>
-          <Name>Id Date</Name>
+          <Name>Jour</Name>
           <Usage>Key</Usage>
           <KeyColumns>
             <KeyColumn>
@@ -147,14 +145,6 @@
             <AttributeRelationship>
               <AttributeID>Mois Key</AttributeID>
               <Name>Mois Key</Name>
-            </AttributeRelationship>
-            <AttributeRelationship>
-              <AttributeID>Libelle Mois</AttributeID>
-              <Name>Libelle Mois</Name>
-            </AttributeRelationship>
-            <AttributeRelationship>
-              <AttributeID>Libelle Jour</AttributeID>
-              <Name>Libelle Jour</Name>
             </AttributeRelationship>
           </AttributeRelationships>
           <OrderBy>Key</OrderBy>
@@ -186,7 +176,7 @@
         </Attribute>
         <Attribute>
           <ID>Mois Key</ID>
-          <Name>Mois Key</Name>
+          <Name>Mois</Name>
           <KeyColumns>
             <KeyColumn>
               <DataType>Integer</DataType>
@@ -210,40 +200,6 @@
               <Name>Annee</Name>
             </AttributeRelationship>
           </AttributeRelationships>
-          <OrderBy>Key</OrderBy>
-          <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
-          <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
-        </Attribute>
-        <Attribute>
-          <ID>Libelle Mois</ID>
-          <Name>Libelle Mois</Name>
-          <KeyColumns>
-            <KeyColumn>
-              <DataType>WChar</DataType>
-              <DataSize>25</DataSize>
-              <Source xsi:type="ColumnBinding">
-                <TableID>dbo_Dim_Temps</TableID>
-                <ColumnID>LibelleMois</ColumnID>
-              </Source>
-            </KeyColumn>
-          </KeyColumns>
-          <OrderBy>Key</OrderBy>
-          <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
-          <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
-        </Attribute>
-        <Attribute>
-          <ID>Libelle Jour</ID>
-          <Name>Libelle Jour</Name>
-          <KeyColumns>
-            <KeyColumn>
-              <DataType>WChar</DataType>
-              <DataSize>10</DataSize>
-              <Source xsi:type="ColumnBinding">
-                <TableID>dbo_Dim_Temps</TableID>
-                <ColumnID>LibelleJour</ColumnID>
-              </Source>
-            </KeyColumn>
-          </KeyColumns>
           <OrderBy>Key</OrderBy>
           <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
           <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
@@ -284,9 +240,9 @@
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
           <Value>
             <dds xmlns="">
-              <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1578" scrolltop="-4159" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="7805" y="10544" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+              <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1578" scrolltop="-4159" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="7303" y="12425" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
                 <font>
-                  <ddsxmlobjectstreamwrapper binary="0100000090019e330100065461686f6d61" />
+                  <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
                 </font>
                 <mouseicon>
                   <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
@@ -295,7 +251,7 @@
               <layoutmanager>
                 <ddsxmlobj />
               </layoutmanager>
-              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Site" left="20" top="0" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="3196" height="4106" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Site" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3196" height="4106" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobjectstreaminitwrapper binary="000e00007c0c00000a100000" />
                 </control>
@@ -751,7 +707,7 @@
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
           <Value>
             <dds xmlns="">
-              <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1899" scrolltop="-4690" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="6601" y="10544" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+              <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1899" scrolltop="-4690" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="7805" y="16748" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
                 <font>
                   <ddsxmlobjectstreamwrapper binary="0100000090019e330100065461686f6d61" />
                 </font>
@@ -762,7 +718,7 @@
               <layoutmanager>
                 <ddsxmlobj />
               </layoutmanager>
-              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Etat" left="20" top="0" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="3000" height="1468" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Etat" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3000" height="1468" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000bc050000" />
                 </control>
@@ -1135,7 +1091,7 @@
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
           <Value>
             <dds xmlns="">
-              <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="38" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1018" scrolltop="-1612" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="70" x="20862" y="10544" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+              <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="38" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-5519" scrolltop="-4333" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="70" x="17410" y="13917" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
                 <font>
                   <ddsxmlobjectstreamwrapper binary="0100000090019e330100065461686f6d61" />
                 </font>
@@ -1361,7 +1317,7 @@
                   <point x="9379" y="8429" />
                 </connector>
               </ddscontrol>
-              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Fait_Satisfaction" left="-741" top="-5292" logicalid="33" controlid="15" masterid="0" hint1="0" hint2="0" width="3704" height="4480" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Fait_Satisfaction" left="-1074" top="-4989" logicalid="33" controlid="15" masterid="0" hint1="0" hint2="0" width="3704" height="4480" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobjectstreaminitwrapper binary="000e0000780e000080110000" />
                 </control>
@@ -1372,7 +1328,7 @@
                 </layoutobject>
                 <shape groupshapeid="0" groupnode="0" />
               </ddscontrol>
-              <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2663" top="-3352" logicalid="34" controlid="16" masterid="0" hint1="0" hint2="0" width="9416" height="5769" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2330" top="-3049" logicalid="34" controlid="16" masterid="0" hint1="0" hint2="0" width="9749" height="5466" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobj>
                     <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -1387,15 +1343,15 @@
                 </layoutobject>
                 <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="15" sourceattachpoint="10" destattachpoint="21" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
                   <point x="11779" y="2017" />
-                  <point x="7371" y="2017" />
-                  <point x="7371" y="-3052" />
-                  <point x="2963" y="-3052" />
+                  <point x="7205" y="2017" />
+                  <point x="7205" y="-2749" />
+                  <point x="2630" y="-2749" />
                 </connector>
               </ddscontrol>
-              <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="1911" top="-1112" logicalid="35" controlid="17" masterid="0" hint1="0" hint2="0" width="1652" height="15774" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2128" top="-809" logicalid="35" controlid="17" masterid="0" hint1="0" hint2="0" width="1435" height="15471" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobj>
-                    <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
                   </ddsxmlobj>
                 </control>
                 <layoutobject>
@@ -1405,14 +1361,14 @@
                     <property name="VisibleAP" value="0" vartype="3" />
                   </ddsxmlobj>
                 </layoutobject>
-                <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="15" sourceattachpoint="0" destattachpoint="11" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="15" sourceattachpoint="0" destattachpoint="13" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
                   <point x="3163" y="14162" />
-                  <point x="3163" y="6675" />
-                  <point x="2211" y="6675" />
-                  <point x="2211" y="-812" />
+                  <point x="3163" y="6827" />
+                  <point x="2428" y="6827" />
+                  <point x="2428" y="-509" />
                 </connector>
               </ddscontrol>
-              <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="135" top="-1112" logicalid="36" controlid="18" masterid="0" hint1="0" hint2="0" width="799" height="5970" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="135" top="-809" logicalid="36" controlid="18" masterid="0" hint1="0" hint2="0" width="943" height="5667" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobj>
                     <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -1425,11 +1381,11 @@
                     <property name="VisibleAP" value="0" vartype="3" />
                   </ddsxmlobj>
                 </layoutobject>
-                <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="15" sourceattachpoint="0" destattachpoint="5" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="15" sourceattachpoint="0" destattachpoint="7" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
                   <point x="534" y="4358" />
-                  <point x="534" y="1773" />
-                  <point x="561" y="1773" />
-                  <point x="561" y="-812" />
+                  <point x="534" y="1925" />
+                  <point x="778" y="1925" />
+                  <point x="778" y="-509" />
                 </connector>
               </ddscontrol>
             </dds>
@@ -1449,19 +1405,19 @@
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
-          <Value>-1018</Value>
+          <Value>-5519</Value>
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
-          <Value>-1612</Value>
+          <Value>-4333</Value>
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
-          <Value>-741</Value>
+          <Value>-1074</Value>
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
-          <Value>-5292</Value>
+          <Value>-4989</Value>
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
@@ -1503,12 +1459,6 @@
             <Attribute>
               <AttributeID>Mois Key</AttributeID>
             </Attribute>
-            <Attribute>
-              <AttributeID>Libelle Mois</AttributeID>
-            </Attribute>
-            <Attribute>
-              <AttributeID>Libelle Jour</AttributeID>
-            </Attribute>
           </Attributes>
           <Hierarchies>
             <Hierarchy>
@@ -1529,12 +1479,6 @@
             </Attribute>
             <Attribute>
               <AttributeID>Mois Key</AttributeID>
-            </Attribute>
-            <Attribute>
-              <AttributeID>Libelle Mois</AttributeID>
-            </Attribute>
-            <Attribute>
-              <AttributeID>Libelle Jour</AttributeID>
             </Attribute>
           </Attributes>
           <Hierarchies>
@@ -1625,12 +1569,6 @@
             </Attribute>
             <Attribute>
               <AttributeID>Mois Key</AttributeID>
-            </Attribute>
-            <Attribute>
-              <AttributeID>Libelle Mois</AttributeID>
-            </Attribute>
-            <Attribute>
-              <AttributeID>Libelle Jour</AttributeID>
             </Attribute>
           </Attributes>
           <Hierarchies>
@@ -1843,6 +1781,7 @@
                   <ColumnID>note_satisfaction</ColumnID>
                 </Source>
               </Source>
+              <Visible>false</Visible>
               <FormatString>#,##0</FormatString>
             </Measure>
             <Measure>
@@ -1867,7 +1806,34 @@
                   <ColumnID>delai_rappel_min</ColumnID>
                 </Source>
               </Source>
+              <Visible>false</Visible>
               <FormatString>#,##0</FormatString>
+            </Measure>
+            <Measure>
+              <ID>Note Satisfaction 1</ID>
+              <Name>Nombre_Notes</Name>
+              <AggregateFunction>Count</AggregateFunction>
+              <Source>
+                <DataType>UnsignedInt</DataType>
+                <Source xsi:type="ColumnBinding">
+                  <TableID>dbo_Fait_Satisfaction</TableID>
+                  <ColumnID>note_satisfaction</ColumnID>
+                </Source>
+              </Source>
+              <Visible>false</Visible>
+            </Measure>
+            <Measure>
+              <ID>Delai Rappel Min 1</ID>
+              <Name>Nombre_Delais</Name>
+              <AggregateFunction>Count</AggregateFunction>
+              <Source>
+                <DataType>Integer</DataType>
+                <Source xsi:type="ColumnBinding">
+                  <TableID>dbo_Fait_Satisfaction</TableID>
+                  <ColumnID>delai_rappel_min</ColumnID>
+                </Source>
+              </Source>
+              <Visible>false</Visible>
             </Measure>
           </Measures>
           <StorageMode>Molap</StorageMode>
@@ -1963,11 +1929,159 @@ The CALCULATE command controls the aggregation of leaf cells in the cube.
 If the CALCULATE command is deleted or modified, the data within the cube is affected.
 You should edit this command only if you manually specify how the cube is aggregated.
 */
-CALCULATE</Text>
+CALCULATE;        
+CREATE MEMBER CURRENTCUBE.[Measures].[Satisfaction moyenne]
+ AS IIF(
+    [Measures].[Nombre_Notes] = 0,
+    NULL,
+    [Measures].[Note de satisfaction] / [Measures].[Nombre_Notes]
+), 
+FORMAT_STRING = "#,##0.00", 
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Satisfaction';       
+CREATE MEMBER CURRENTCUBE.[Measures].[Délai moyen de résolution (min)]
+ AS IIF([Measures].[Nombre incidents]= 0, NULL,[Measures].[Délai de résolution min]/[Measures].[Nombre incidents]), 
+FORMAT_STRING = "#,##0.0", 
+VISIBLE = 1 ,  DISPLAY_FOLDER = 'KPIs' ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';        
+CREATE MEMBER CURRENTCUBE.[Measures].[Délai de rappel moyen]
+ AS IIF(
+    [Measures].[Nombre_Delais] = 0,
+    NULL,
+    [Measures].[Délai de rappel min] / [Measures].[Nombre_Delais]
+), 
+FORMAT_STRING = "#,##0.00", 
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Satisfaction'; 
+CREATE MEMBER CURRENTCUBE.[Measures].[Taux gravité élevée]
+ AS CASE WHEN ([Measures].[Nombre incidents], [Gravite].[Id Gravite].DefaultMember) &gt; 0
+THEN CoalesceEmpty(([Measures].[Nombre incidents], [Gravite].[Id Gravite].&amp;[1]), 0)
+     / ([Measures].[Nombre incidents], [Gravite].[Id Gravite].DefaultMember)
+ELSE NULL END, 
+FORMAT_STRING = "Percent", 
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents'  ; </Text>
             </Command>
           </Commands>
         </MdxScript>
       </MdxScripts>
+      <Kpis>
+        <Kpi>
+          <ID>KPI</ID>
+          <Name>Délai de résolution</Name>
+          <Value>[Measures].[Délai moyen de résolution (min)]</Value>
+          <Goal>6000</Goal>
+          <Status>CASE
+  WHEN IsEmpty(KPIValue("Délai de résolution")) THEN NULL
+  WHEN KPIValue("Délai de résolution") &lt;= KPIGoal("Délai de résolution") THEN 1
+  WHEN KPIValue("Délai de résolution") &lt;= KPIGoal("Délai de résolution") * 1.25 THEN 0
+  ELSE -1
+END</Status>
+          <Trend>Case
+  When IsEmpty([Measures].[Délai moyen de résolution (min)]) Or
+       IsEmpty(([Measures].[Délai moyen de résolution (min)], [Temps].[Mois].CurrentMember.PrevMember)) Then 0
+  When [Measures].[Délai moyen de résolution (min)] &lt;
+       ([Measures].[Délai moyen de résolution (min)], [Temps].[Mois].CurrentMember.PrevMember) Then 1
+  When [Measures].[Délai moyen de résolution (min)] &gt;
+       ([Measures].[Délai moyen de résolution (min)], [Temps].[Mois].CurrentMember.PrevMember) Then -1
+  Else 0
+End</Trend>
+          <TrendGraphic>Standard Arrow</TrendGraphic>
+          <StatusGraphic>Traffic Light</StatusGraphic>
+        </Kpi>
+        <Kpi>
+          <ID>KPI 1</ID>
+          <Name>Satisfaction moyenne</Name>
+          <AssociatedMeasureGroupID>Fait Satisfaction</AssociatedMeasureGroupID>
+          <Value>[Measures].[Satisfaction moyenne]</Value>
+          <Goal>4</Goal>
+          <Status>Case
+  When IsEmpty([Measures].[Satisfaction moyenne]) Then NULL
+  When [Measures].[Satisfaction moyenne] &gt;= 4   Then 1
+  When [Measures].[Satisfaction moyenne] &gt;= 3.2 Then 0
+  Else -1
+End</Status>
+          <Trend>Case
+  When IsEmpty([Measures].[Satisfaction moyenne]) Or
+       IsEmpty(([Measures].[Satisfaction moyenne], [Temps].[Mois].CurrentMember.PrevMember)) Then 0
+  When [Measures].[Satisfaction moyenne] &gt;
+       ([Measures].[Satisfaction moyenne], [Temps].[Mois].CurrentMember.PrevMember) Then 1
+  When [Measures].[Satisfaction moyenne] &lt;
+       ([Measures].[Satisfaction moyenne], [Temps].[Mois].CurrentMember.PrevMember) Then -1
+  Else 0
+End</Trend>
+          <TrendGraphic>Standard Arrow</TrendGraphic>
+          <StatusGraphic>Traffic Light</StatusGraphic>
+        </Kpi>
+        <Kpi>
+          <ID>KPI 2</ID>
+          <Name>Délai de rappel moyen</Name>
+          <AssociatedMeasureGroupID>Fait Satisfaction</AssociatedMeasureGroupID>
+          <Value>[Measures].[Délai de rappel moyen]</Value>
+          <Goal>60</Goal>
+          <Status>Case
+  When IsEmpty([Measures].[Délai de rappel moyen]) Then NULL
+  When [Measures].[Délai de rappel moyen] &lt;= 60  Then 1
+  When [Measures].[Délai de rappel moyen] &lt;= 90  Then 0
+  Else -1
+End</Status>
+          <Trend>Case
+  When IsEmpty([Measures].[Délai de rappel moyen]) Or
+       IsEmpty(([Measures].[Délai de rappel moyen], [Temps].[Mois].CurrentMember.PrevMember)) Then 0
+  When [Measures].[Délai de rappel moyen] &lt;
+       ([Measures].[Délai de rappel moyen], [Temps].[Mois].CurrentMember.PrevMember) Then 1
+  When [Measures].[Délai de rappel moyen] &gt;
+       ([Measures].[Délai de rappel moyen], [Temps].[Mois].CurrentMember.PrevMember) Then -1
+  Else 0
+End</Trend>
+          <TrendGraphic>Standard Arrow</TrendGraphic>
+          <StatusGraphic>Traffic Light</StatusGraphic>
+        </Kpi>
+        <Kpi>
+          <ID>KPI 4</ID>
+          <Name>Volume incidents</Name>
+          <AssociatedMeasureGroupID>Fait Incident</AssociatedMeasureGroupID>
+          <Value>[Measures].[Nombre incidents]</Value>
+          <Goal>IIF([Temps].[Mois].CurrentMember.Level.Ordinal = 0, 60, 10)</Goal>
+          <Status>Case
+  When IsEmpty([Measures].[Nombre incidents]) Then NULL
+  When [Measures].[Nombre incidents] &lt;=
+       IIF([Temps].[Mois].CurrentMember.Level.Ordinal = 0, 60, 10) Then 1
+  When [Measures].[Nombre incidents] &lt;=
+       IIF([Temps].[Mois].CurrentMember.Level.Ordinal = 0, 60, 10) * 1.25 Then 0
+  Else -1
+End</Status>
+          <Trend>Case
+  When IsEmpty([Measures].[Nombre incidents]) Or
+       IsEmpty(([Measures].[Nombre incidents], [Temps].[Mois].CurrentMember.PrevMember)) Then 0
+  When [Measures].[Nombre incidents] &lt;
+       ([Measures].[Nombre incidents], [Temps].[Mois].CurrentMember.PrevMember) Then 1
+  When [Measures].[Nombre incidents] &gt;
+       ([Measures].[Nombre incidents], [Temps].[Mois].CurrentMember.PrevMember) Then -1
+  Else 0
+End</Trend>
+          <TrendGraphic>Standard Arrow</TrendGraphic>
+          <StatusGraphic>Traffic Light</StatusGraphic>
+        </Kpi>
+        <Kpi>
+          <ID>KPI 3</ID>
+          <Name>Taux incidents de gravité élevée</Name>
+          <AssociatedMeasureGroupID>Fait Incident</AssociatedMeasureGroupID>
+          <Value>[Measures].[Taux gravité élevée]</Value>
+          <Goal>0.15</Goal>
+          <Status>CASE
+  WHEN IsEmpty(KPIValue("Taux incidents de gravité élevée")) THEN NULL
+  WHEN KPIValue("Taux incidents de gravité élevée") &lt;= KPIGoal("Taux incidents de gravité élevée") THEN 1
+  WHEN KPIValue("Taux incidents de gravité élevée") &lt;= KPIGoal("Taux incidents de gravité élevée") * 1.25 THEN 0
+  ELSE -1
+END</Status>
+          <Trend>CASE
+  WHEN IsEmpty(KPIValue("Taux incidents de gravité élevée")) THEN NULL
+  WHEN IsEmpty((KPIValue("Taux incidents de gravité élevée"), [Date Detection].[Mois].CurrentMember.PrevMember)) THEN 0
+  WHEN KPIValue("Taux incidents de gravité élevée") &lt; (KPIValue("Taux incidents de gravité élevée"), [Date Detection].[Mois].CurrentMember.PrevMember) THEN 1
+  WHEN KPIValue("Taux incidents de gravité élevée") = (KPIValue("Taux incidents de gravité élevée"), [Date Detection].[Mois].CurrentMember.PrevMember) THEN 0
+  ELSE -1
+END</Trend>
+          <TrendGraphic>Standard Arrow</TrendGraphic>
+          <StatusGraphic>Traffic Light</StatusGraphic>
+        </Kpi>
+      </Kpis>
     </Cube>
   </Cubes>
   <DataSources>
@@ -2016,9 +2130,9 @@ CALCULATE</Text>
                 <Name>_ALL_TABLES_</Name>
                 <DiagramLayout>
                   <dds>
-                    <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="38" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="12968" scrolltop="10572" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="140" x="15716" y="9657" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+                    <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="38" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-954" scrolltop="3562" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="140" x="17939" y="13930" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
                       <font>
-                        <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+                        <ddsxmlobjectstreamwrapper binary="0100000090019e330100065461686f6d61" />
                       </font>
                       <mouseicon>
                         <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
@@ -2027,7 +2141,7 @@ CALCULATE</Text>
                     <layoutmanager>
                       <ddsxmlobj />
                     </layoutmanager>
-                    <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Categorie (dbo)" left="14953" top="18241" logicalid="19" controlid="1" masterid="0" hint1="0" hint2="0" width="3810" height="1947" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Categorie (dbo)" left="14953" top="14392" logicalid="19" controlid="1" masterid="0" hint1="0" hint2="0" width="3810" height="1947" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobjectstreaminitwrapper binary="000e0000e20e00009b070000" />
                       </control>
@@ -2038,7 +2152,7 @@ CALCULATE</Text>
                       </layoutobject>
                       <shape groupshapeid="0" groupnode="0" />
                     </ddscontrol>
-                    <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Equipement (dbo)" left="0" top="17810" logicalid="20" controlid="2" masterid="0" hint1="0" hint2="0" width="4128" height="2307" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Equipement (dbo)" left="0" top="13961" logicalid="20" controlid="2" masterid="0" hint1="0" hint2="0" width="4128" height="2307" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobjectstreaminitwrapper binary="000e00002010000003090000" />
                       </control>
@@ -2049,7 +2163,7 @@ CALCULATE</Text>
                       </layoutobject>
                       <shape groupshapeid="0" groupnode="0" />
                     </ddscontrol>
-                    <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Etat (dbo)" left="4339" top="3849" logicalid="21" controlid="3" masterid="0" hint1="0" hint2="0" width="3000" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Etat (dbo)" left="4339" top="0" logicalid="21" controlid="3" masterid="0" hint1="0" hint2="0" width="3000" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000034060000" />
                       </control>
@@ -2060,7 +2174,7 @@ CALCULATE</Text>
                       </layoutobject>
                       <shape groupshapeid="0" groupnode="0" />
                     </ddscontrol>
-                    <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Site (dbo)" left="13720" top="7272" logicalid="22" controlid="4" masterid="0" hint1="0" hint2="0" width="3196" height="4106" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Site (dbo)" left="13720" top="3423" logicalid="22" controlid="4" masterid="0" hint1="0" hint2="0" width="3196" height="4106" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobjectstreaminitwrapper binary="000e00007c0c00000a100000" />
                       </control>
@@ -2071,7 +2185,7 @@ CALCULATE</Text>
                       </layoutobject>
                       <shape groupshapeid="0" groupnode="0" />
                     </ddscontrol>
-                    <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Temps (dbo)" left="6744" top="16338" logicalid="23" controlid="5" masterid="0" hint1="0" hint2="0" width="3048" height="3387" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Temps (dbo)" left="6744" top="12489" logicalid="23" controlid="5" masterid="0" hint1="0" hint2="0" width="3048" height="3387" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobjectstreaminitwrapper binary="000e0000e80b00003b0d0000" />
                       </control>
@@ -2082,7 +2196,7 @@ CALCULATE</Text>
                       </layoutobject>
                       <shape groupshapeid="0" groupnode="0" />
                     </ddscontrol>
-                    <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Fait_Incident (dbo)" left="3377" top="9992" logicalid="24" controlid="6" masterid="0" hint1="0" hint2="0" width="3831" height="4466" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Fait_Incident (dbo)" left="3377" top="6143" logicalid="24" controlid="6" masterid="0" hint1="0" hint2="0" width="3831" height="4466" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobjectstreaminitwrapper binary="000e0000f70e000072110000" />
                       </control>
@@ -2093,7 +2207,7 @@ CALCULATE</Text>
                       </layoutobject>
                       <shape groupshapeid="0" groupnode="0" />
                     </ddscontrol>
-                    <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Fait_Satisfaction (dbo)" left="16725" top="12094" logicalid="25" controlid="7" masterid="0" hint1="0" hint2="0" width="3366" height="3747" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Fait_Satisfaction (dbo)" left="16725" top="8245" logicalid="25" controlid="7" masterid="0" hint1="0" hint2="0" width="3366" height="3747" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobjectstreaminitwrapper binary="000e0000260d0000a30e0000" />
                       </control>
@@ -2104,7 +2218,7 @@ CALCULATE</Text>
                       </layoutobject>
                       <shape groupshapeid="0" groupnode="0" />
                     </ddscontrol>
-                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="1665" top="14158" logicalid="26" controlid="8" masterid="0" hint1="0" hint2="0" width="3927" height="4152" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="1665" top="10309" logicalid="26" controlid="8" masterid="0" hint1="0" hint2="0" width="3927" height="4152" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobj>
                           <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -2118,13 +2232,13 @@ CALCULATE</Text>
                         </ddsxmlobj>
                       </layoutobject>
                       <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="6" sourceattachpoint="6" destattachpoint="7" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                        <point x="2064" y="17810" />
-                        <point x="2064" y="16321" />
-                        <point x="5292" y="16321" />
-                        <point x="5292" y="14458" />
+                        <point x="2064" y="13961" />
+                        <point x="2064" y="12472" />
+                        <point x="5292" y="12472" />
+                        <point x="5292" y="10609" />
                       </connector>
                     </ddscontrol>
-                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6092" top="14158" logicalid="27" controlid="9" masterid="0" hint1="0" hint2="0" width="2026" height="2680" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6092" top="10309" logicalid="27" controlid="9" masterid="0" hint1="0" hint2="0" width="2026" height="2680" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobj>
                           <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -2138,13 +2252,13 @@ CALCULATE</Text>
                         </ddsxmlobj>
                       </layoutobject>
                       <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="6" sourceattachpoint="2" destattachpoint="11" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                        <point x="7718" y="16338" />
-                        <point x="7718" y="15398" />
-                        <point x="6392" y="15398" />
-                        <point x="6392" y="14458" />
+                        <point x="7718" y="12489" />
+                        <point x="7718" y="11549" />
+                        <point x="6392" y="11549" />
+                        <point x="6392" y="10609" />
                       </connector>
                     </ddscontrol>
-                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6642" top="14158" logicalid="28" controlid="10" masterid="0" hint1="0" hint2="0" width="926" height="2680" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6642" top="10309" logicalid="28" controlid="10" masterid="0" hint1="0" hint2="0" width="926" height="2680" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobj>
                           <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -2158,13 +2272,13 @@ CALCULATE</Text>
                         </ddsxmlobj>
                       </layoutobject>
                       <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="6" sourceattachpoint="0" destattachpoint="13" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                        <point x="7168" y="16338" />
-                        <point x="7168" y="15398" />
-                        <point x="6942" y="15398" />
-                        <point x="6942" y="14458" />
+                        <point x="7168" y="12489" />
+                        <point x="7168" y="11549" />
+                        <point x="6942" y="11549" />
+                        <point x="6942" y="10609" />
                       </connector>
                     </ddscontrol>
-                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6908" top="12475" logicalid="29" controlid="11" masterid="0" hint1="0" hint2="0" width="8345" height="7139" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6908" top="8626" logicalid="29" controlid="11" masterid="0" hint1="0" hint2="0" width="8345" height="7139" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobj>
                           <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -2178,13 +2292,13 @@ CALCULATE</Text>
                         </ddsxmlobj>
                       </layoutobject>
                       <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="6" sourceattachpoint="16" destattachpoint="23" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                        <point x="14953" y="19214" />
-                        <point x="11140" y="19214" />
-                        <point x="11140" y="12775" />
-                        <point x="7208" y="12775" />
+                        <point x="14953" y="15365" />
+                        <point x="11140" y="15365" />
+                        <point x="11140" y="8926" />
+                        <point x="7208" y="8926" />
                       </connector>
                     </ddscontrol>
-                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6908" top="7276" logicalid="30" controlid="12" masterid="0" hint1="0" hint2="0" width="7112" height="4149" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6908" top="3427" logicalid="30" controlid="12" masterid="0" hint1="0" hint2="0" width="7112" height="4149" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobj>
                           <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -2198,13 +2312,13 @@ CALCULATE</Text>
                         </ddsxmlobj>
                       </layoutobject>
                       <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="6" sourceattachpoint="10" destattachpoint="17" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                        <point x="13720" y="7675" />
-                        <point x="11294" y="7675" />
-                        <point x="11294" y="11125" />
-                        <point x="7208" y="11125" />
+                        <point x="13720" y="3826" />
+                        <point x="11294" y="3826" />
+                        <point x="11294" y="7276" />
+                        <point x="7208" y="7276" />
                       </connector>
                     </ddscontrol>
-                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="15469" top="10879" logicalid="31" controlid="13" masterid="0" hint1="0" hint2="0" width="2139" height="1515" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="15469" top="7030" logicalid="31" controlid="13" masterid="0" hint1="0" hint2="0" width="2139" height="1515" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobj>
                           <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -2218,15 +2332,15 @@ CALCULATE</Text>
                         </ddsxmlobj>
                       </layoutobject>
                       <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="7" sourceattachpoint="7" destattachpoint="0" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                        <point x="15868" y="11378" />
-                        <point x="15868" y="11778" />
-                        <point x="16588" y="11778" />
-                        <point x="16588" y="11694" />
-                        <point x="17308" y="11694" />
-                        <point x="17308" y="12094" />
+                        <point x="15868" y="7529" />
+                        <point x="15868" y="7929" />
+                        <point x="16588" y="7929" />
+                        <point x="16588" y="7845" />
+                        <point x="17308" y="7845" />
+                        <point x="17308" y="8245" />
                       </connector>
                     </ddscontrol>
-                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="15359" top="15541" logicalid="32" controlid="14" masterid="0" hint1="0" hint2="0" width="2249" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="15359" top="11692" logicalid="32" controlid="14" masterid="0" hint1="0" hint2="0" width="2249" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobj>
                           <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -2240,13 +2354,13 @@ CALCULATE</Text>
                         </ddsxmlobj>
                       </layoutobject>
                       <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="7" sourceattachpoint="2" destattachpoint="1" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                        <point x="15758" y="18241" />
-                        <point x="15758" y="17164" />
-                        <point x="17308" y="17164" />
-                        <point x="17308" y="15841" />
+                        <point x="15758" y="14392" />
+                        <point x="15758" y="13315" />
+                        <point x="17308" y="13315" />
+                        <point x="17308" y="11992" />
                       </connector>
                     </ddscontrol>
-                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="9492" top="14767" logicalid="33" controlid="15" masterid="0" hint1="0" hint2="0" width="7533" height="2564" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="9492" top="10918" logicalid="33" controlid="15" masterid="0" hint1="0" hint2="0" width="7533" height="2564" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobj>
                           <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -2260,13 +2374,13 @@ CALCULATE</Text>
                         </ddsxmlobj>
                       </layoutobject>
                       <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="7" sourceattachpoint="11" destattachpoint="20" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                        <point x="9792" y="16931" />
-                        <point x="13866" y="16931" />
-                        <point x="13866" y="15067" />
-                        <point x="16725" y="15067" />
+                        <point x="9792" y="13082" />
+                        <point x="13866" y="13082" />
+                        <point x="13866" y="11218" />
+                        <point x="16725" y="11218" />
                       </connector>
                     </ddscontrol>
-                    <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Gravite (dbo)" left="7714" top="6079" logicalid="34" controlid="16" masterid="0" hint1="0" hint2="0" width="3000" height="1516" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Gravite (dbo)" left="7714" top="2230" logicalid="34" controlid="16" masterid="0" hint1="0" hint2="0" width="3000" height="1516" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000ec050000" />
                       </control>
@@ -2277,7 +2391,7 @@ CALCULATE</Text>
                       </layoutobject>
                       <shape groupshapeid="0" groupnode="0" />
                     </ddscontrol>
-                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="4992" top="7096" logicalid="35" controlid="17" masterid="0" hint1="0" hint2="0" width="3522" height="3196" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="4992" top="3247" logicalid="35" controlid="17" masterid="0" hint1="0" hint2="0" width="3522" height="3196" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobj>
                           <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -2291,13 +2405,13 @@ CALCULATE</Text>
                         </ddsxmlobj>
                       </layoutobject>
                       <connector lineroutestyle="MSDDS.Rectilinear" sourceid="16" destid="6" sourceattachpoint="1" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                        <point x="8114" y="7595" />
-                        <point x="8114" y="9592" />
-                        <point x="5292" y="9592" />
-                        <point x="5292" y="9992" />
+                        <point x="8114" y="3746" />
+                        <point x="8114" y="5743" />
+                        <point x="5292" y="5743" />
+                        <point x="5292" y="6143" />
                       </connector>
                     </ddscontrol>
-                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="4442" top="4938" logicalid="36" controlid="18" masterid="0" hint1="0" hint2="0" width="1247" height="5354" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                    <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="4442" top="1089" logicalid="36" controlid="18" masterid="0" hint1="0" hint2="0" width="1247" height="5354" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                       <control>
                         <ddsxmlobj>
                           <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -2311,18 +2425,18 @@ CALCULATE</Text>
                         </ddsxmlobj>
                       </layoutobject>
                       <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="6" sourceattachpoint="3" destattachpoint="4" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
-                        <point x="5289" y="5437" />
-                        <point x="5289" y="5837" />
-                        <point x="4742" y="5837" />
-                        <point x="4742" y="9992" />
+                        <point x="5289" y="1588" />
+                        <point x="5289" y="1988" />
+                        <point x="4742" y="1988" />
+                        <point x="4742" y="6143" />
                       </connector>
                     </ddscontrol>
                   </dds>
                 </DiagramLayout>
                 <ShowRelationshipNames>False</ShowRelationshipNames>
                 <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
-                <DiagramViewPortLeft>12968</DiagramViewPortLeft>
-                <DiagramViewPortTop>10572</DiagramViewPortTop>
+                <DiagramViewPortLeft>-954</DiagramViewPortLeft>
+                <DiagramViewPortTop>3562</DiagramViewPortTop>
                 <DiagramBoundingLeft>0</DiagramBoundingLeft>
                 <DiagramBoundingTop>0</DiagramBoundingTop>
                 <DiagramZoom>140</DiagramZoom>
@@ -2564,37 +2678,37 @@ CALCULATE</Text>
               <xs:selector xpath=".//dbo_Dim_Gravite" />
               <xs:field xpath="id_gravite" />
             </xs:unique>
-            <xs:keyref name="FK_FS_Site" refer="dbo_Dim_Site_Constraint1">
+            <xs:keyref name="FK_FS_Date" refer="dbo_Dim_Temps_Constraint1">
               <xs:selector xpath=".//dbo_Fait_Satisfaction" />
-              <xs:field xpath="id_site" />
+              <xs:field xpath="id_date" />
             </xs:keyref>
             <xs:keyref name="FK_FS_Categorie" refer="Constraint1">
               <xs:selector xpath=".//dbo_Fait_Satisfaction" />
               <xs:field xpath="id_categorie" />
             </xs:keyref>
-            <xs:keyref name="FK_FS_Date" refer="dbo_Dim_Temps_Constraint1">
+            <xs:keyref name="FK_FS_Site" refer="dbo_Dim_Site_Constraint1">
               <xs:selector xpath=".//dbo_Fait_Satisfaction" />
-              <xs:field xpath="id_date" />
+              <xs:field xpath="id_site" />
             </xs:keyref>
-            <xs:keyref name="FK_FI_Equipement" refer="dbo_Dim_Equipement_Constraint1">
+            <xs:keyref name="FK_FI_Site" refer="dbo_Dim_Site_Constraint1">
               <xs:selector xpath=".//dbo_Fait_Incident" />
-              <xs:field xpath="id_equipement" />
-            </xs:keyref>
-            <xs:keyref name="FK_FI_Cloture" refer="dbo_Dim_Temps_Constraint1">
-              <xs:selector xpath=".//dbo_Fait_Incident" />
-              <xs:field xpath="id_date_cloture" />
-            </xs:keyref>
-            <xs:keyref name="FK_FI_Detection" refer="dbo_Dim_Temps_Constraint1">
-              <xs:selector xpath=".//dbo_Fait_Incident" />
-              <xs:field xpath="id_date_detection" />
+              <xs:field xpath="id_site" />
             </xs:keyref>
             <xs:keyref name="FK_FI_Categorie" refer="Constraint1">
               <xs:selector xpath=".//dbo_Fait_Incident" />
               <xs:field xpath="id_categorie" />
             </xs:keyref>
-            <xs:keyref name="FK_FI_Site" refer="dbo_Dim_Site_Constraint1">
+            <xs:keyref name="FK_FI_Detection" refer="dbo_Dim_Temps_Constraint1">
               <xs:selector xpath=".//dbo_Fait_Incident" />
-              <xs:field xpath="id_site" />
+              <xs:field xpath="id_date_detection" />
+            </xs:keyref>
+            <xs:keyref name="FK_FI_Cloture" refer="dbo_Dim_Temps_Constraint1">
+              <xs:selector xpath=".//dbo_Fait_Incident" />
+              <xs:field xpath="id_date_cloture" />
+            </xs:keyref>
+            <xs:keyref name="FK_FI_Equipement" refer="dbo_Dim_Equipement_Constraint1">
+              <xs:selector xpath=".//dbo_Fait_Incident" />
+              <xs:field xpath="id_equipement" />
             </xs:keyref>
           </xs:element>
           <xs:annotation>
