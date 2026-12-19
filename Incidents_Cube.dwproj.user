@@ -3,7 +3,7 @@
     <Configuration>
       <Name>Development</Name>
       <Options>
-        <TargetServer>HOUDA\MYSQLSERVER</TargetServer>
+        <TargetServer>NARIMANE\SSASCUBE</TargetServer>
         <TargetDatabase>Incidents_Cube</TargetDatabase>
         <StartObject>
           <ObjectId></ObjectId>
