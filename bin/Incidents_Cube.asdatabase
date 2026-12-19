@@ -1091,7 +1091,7 @@
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
           <Value>
             <dds xmlns="">
-              <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="38" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-5519" scrolltop="-4333" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="70" x="17410" y="13917" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+              <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="38" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1583" scrolltop="-2258" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="60" x="17410" y="15941" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
                 <font>
                   <ddsxmlobjectstreamwrapper binary="0100000090019e330100065461686f6d61" />
                 </font>
@@ -1405,11 +1405,11 @@
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
-          <Value>-5519</Value>
+          <Value>-1583</Value>
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
-          <Value>-4333</Value>
+          <Value>-2258</Value>
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
@@ -1421,7 +1421,7 @@
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
-          <Value>70</Value>
+          <Value>60</Value>
         </Annotation>
       </Annotations>
       <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
@@ -1929,7 +1929,22 @@ The CALCULATE command controls the aggregation of leaf cells in the cube.
 If the CALCULATE command is deleted or modified, the data within the cube is affected.
 You should edit this command only if you manually specify how the cube is aggregated.
 */
-CALCULATE;        
+CALCULATE;   
+CREATE MEMBER CURRENTCUBE.[Measures].[Objectif clôture]
+ AS 0.95, 
+FORMAT_STRING = "Percent", 
+VISIBLE = 0 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';   
+CREATE MEMBER CURRENTCUBE.[Measures].[Taux clôture %]
+ AS CASE WHEN [Measures].[Nombre incidents] = 0 THEN NULL
+ELSE Round(
+  Sum(Exists([Date Detection].[Mois].[Mois].Members, [Date Detection].[Mois].CurrentMember),
+      ([Measures].[Nombre incidents],
+       [Date Detection].[Mois].CurrentMember,
+       LinkMember([Date Detection].[Mois].CurrentMember, [Date Cloture].[Mois])))
+  / [Measures].[Nombre incidents], 4)
+END, 
+FORMAT_STRING = "Percent", 
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';            
 CREATE MEMBER CURRENTCUBE.[Measures].[Satisfaction moyenne]
  AS IIF(
     [Measures].[Nombre_Notes] = 0,
@@ -1937,11 +1952,17 @@ CREATE MEMBER CURRENTCUBE.[Measures].[Satisfaction moyenne]
     [Measures].[Note de satisfaction] / [Measures].[Nombre_Notes]
 ), 
 FORMAT_STRING = "#,##0.00", 
-VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Satisfaction';       
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Satisfaction';           
 CREATE MEMBER CURRENTCUBE.[Measures].[Délai moyen de résolution (min)]
- AS IIF([Measures].[Nombre incidents]= 0, NULL,[Measures].[Délai de résolution min]/[Measures].[Nombre incidents]), 
+ AS IIF([Measures].[Nombre incidents clôturés] = 0, NULL,
+        [Measures].[Délai de résolution min] / [Measures].[Nombre incidents clôturés]), 
 FORMAT_STRING = "#,##0.0", 
-VISIBLE = 1 ,  DISPLAY_FOLDER = 'KPIs' ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';        
+VISIBLE = 1 ,  DISPLAY_FOLDER = 'KPIs' ,  ASSOCIATED_MEASURE_GROUP = 'Incidents'  ;  
+CREATE MEMBER CURRENTCUBE.[Measures].[Nombre incidents clôturés]
+ AS Sum([Date Cloture].[Mois].[Mois].Members,
+        [Measures].[Nombre incidents]), 
+FORMAT_STRING = "0", 
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';            
 CREATE MEMBER CURRENTCUBE.[Measures].[Délai de rappel moyen]
  AS IIF(
     [Measures].[Nombre_Delais] = 0,
@@ -1949,14 +1970,18 @@ CREATE MEMBER CURRENTCUBE.[Measures].[Délai de rappel moyen]
     [Measures].[Délai de rappel min] / [Measures].[Nombre_Delais]
 ), 
 FORMAT_STRING = "#,##0.00", 
-VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Satisfaction'; 
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Satisfaction';     
 CREATE MEMBER CURRENTCUBE.[Measures].[Taux gravité élevée]
  AS CASE WHEN ([Measures].[Nombre incidents], [Gravite].[Id Gravite].DefaultMember) &gt; 0
 THEN CoalesceEmpty(([Measures].[Nombre incidents], [Gravite].[Id Gravite].&amp;[1]), 0)
      / ([Measures].[Nombre incidents], [Gravite].[Id Gravite].DefaultMember)
 ELSE NULL END, 
 FORMAT_STRING = "Percent", 
-VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents'  ; </Text>
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';    
+CREATE MEMBER CURRENTCUBE.[Measures].[Objectif gravité élevée]
+ AS 0.2, 
+FORMAT_STRING = "Percent", 
+VISIBLE = 0 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents'; </Text>
             </Command>
           </Commands>
         </MdxScript>
@@ -1964,48 +1989,50 @@ VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents'  ; </Text>
       <Kpis>
         <Kpi>
           <ID>KPI</ID>
-          <Name>Délai de résolution</Name>
-          <Value>[Measures].[Délai moyen de résolution (min)]</Value>
-          <Goal>6000</Goal>
+          <Name>Délai de résolution par jours</Name>
+          <AssociatedMeasureGroupID>Fait Incident</AssociatedMeasureGroupID>
+          <Value>Round([Measures].[Délai moyen de résolution (min)] / 1440, 2)</Value>
+          <Goal>CASE
+  WHEN [Gravite].[Id Gravite].CurrentMember IS [Gravite].[Id Gravite].&amp;[1] THEN 2
+  WHEN [Gravite].[Id Gravite].CurrentMember IS [Gravite].[Id Gravite].&amp;[2] THEN 5
+  WHEN [Gravite].[Id Gravite].CurrentMember IS [Gravite].[Id Gravite].&amp;[3] THEN 7
+  ELSE 4
+END</Goal>
           <Status>CASE
-  WHEN IsEmpty(KPIValue("Délai de résolution")) THEN NULL
-  WHEN KPIValue("Délai de résolution") &lt;= KPIGoal("Délai de résolution") THEN 1
-  WHEN KPIValue("Délai de résolution") &lt;= KPIGoal("Délai de résolution") * 1.25 THEN 0
+  WHEN IsEmpty(KPIValue("Délai de résolution par jours")) THEN NULL
+  WHEN KPIValue("Délai de résolution par jours") &lt;= KPIGoal("Délai de résolution par jours") THEN 1
   ELSE -1
 END</Status>
-          <Trend>Case
-  When IsEmpty([Measures].[Délai moyen de résolution (min)]) Or
-       IsEmpty(([Measures].[Délai moyen de résolution (min)], [Temps].[Mois].CurrentMember.PrevMember)) Then 0
-  When [Measures].[Délai moyen de résolution (min)] &lt;
-       ([Measures].[Délai moyen de résolution (min)], [Temps].[Mois].CurrentMember.PrevMember) Then 1
-  When [Measures].[Délai moyen de résolution (min)] &gt;
-       ([Measures].[Délai moyen de résolution (min)], [Temps].[Mois].CurrentMember.PrevMember) Then -1
-  Else 0
-End</Trend>
+          <Trend>CASE
+  WHEN [Date Detection].[Mois].CurrentMember.Level.Ordinal = 0 THEN 0
+  WHEN IsEmpty(KPIValue("Délai de résolution par jours")) THEN NULL
+  WHEN IsEmpty((KPIValue("Délai de résolution par jours"), [Date Detection].[Mois].CurrentMember.PrevMember)) THEN 0
+  WHEN KPIValue("Délai de résolution par jours") &lt; (KPIValue("Délai de résolution par jours"), [Date Detection].[Mois].CurrentMember.PrevMember) THEN 1
+  WHEN KPIValue("Délai de résolution par jours") = (KPIValue("Délai de résolution par jours"), [Date Detection].[Mois].CurrentMember.PrevMember) THEN 0
+  ELSE -1
+END</Trend>
           <TrendGraphic>Standard Arrow</TrendGraphic>
           <StatusGraphic>Traffic Light</StatusGraphic>
         </Kpi>
         <Kpi>
           <ID>KPI 1</ID>
-          <Name>Satisfaction moyenne</Name>
+          <Name>Note moyenne de satisfaction</Name>
           <AssociatedMeasureGroupID>Fait Satisfaction</AssociatedMeasureGroupID>
           <Value>[Measures].[Satisfaction moyenne]</Value>
-          <Goal>4</Goal>
-          <Status>Case
-  When IsEmpty([Measures].[Satisfaction moyenne]) Then NULL
-  When [Measures].[Satisfaction moyenne] &gt;= 4   Then 1
-  When [Measures].[Satisfaction moyenne] &gt;= 3.2 Then 0
-  Else -1
-End</Status>
-          <Trend>Case
-  When IsEmpty([Measures].[Satisfaction moyenne]) Or
-       IsEmpty(([Measures].[Satisfaction moyenne], [Temps].[Mois].CurrentMember.PrevMember)) Then 0
-  When [Measures].[Satisfaction moyenne] &gt;
-       ([Measures].[Satisfaction moyenne], [Temps].[Mois].CurrentMember.PrevMember) Then 1
-  When [Measures].[Satisfaction moyenne] &lt;
-       ([Measures].[Satisfaction moyenne], [Temps].[Mois].CurrentMember.PrevMember) Then -1
-  Else 0
-End</Trend>
+          <Goal>3.5</Goal>
+          <Status>CASE
+  WHEN IsEmpty([Measures].[Satisfaction moyenne]) THEN NULL
+  WHEN [Measures].[Satisfaction moyenne] &gt;= KPIGoal("Note moyenne de satisfaction") THEN 1
+  WHEN [Measures].[Satisfaction moyenne] &gt;= 0.9 * KPIGoal("Note moyenne de satisfaction") THEN 0
+  ELSE -1
+END</Status>
+          <Trend>CASE
+  WHEN IsEmpty([Measures].[Satisfaction moyenne]) OR
+       IsEmpty(([Measures].[Satisfaction moyenne], [Temps].[Mois].CurrentMember.PrevMember)) THEN 0
+  WHEN [Measures].[Satisfaction moyenne] &gt; ([Measures].[Satisfaction moyenne], [Temps].[Mois].CurrentMember.PrevMember) THEN 1
+  WHEN [Measures].[Satisfaction moyenne] &lt; ([Measures].[Satisfaction moyenne], [Temps].[Mois].CurrentMember.PrevMember) THEN -1
+  ELSE 0
+END</Trend>
           <TrendGraphic>Standard Arrow</TrendGraphic>
           <StatusGraphic>Traffic Light</StatusGraphic>
         </Kpi>
@@ -2014,7 +2041,7 @@ End</Trend>
           <Name>Délai de rappel moyen</Name>
           <AssociatedMeasureGroupID>Fait Satisfaction</AssociatedMeasureGroupID>
           <Value>[Measures].[Délai de rappel moyen]</Value>
-          <Goal>60</Goal>
+          <Goal>90</Goal>
           <Status>Case
   When IsEmpty([Measures].[Délai de rappel moyen]) Then NULL
   When [Measures].[Délai de rappel moyen] &lt;= 60  Then 1
@@ -2035,27 +2062,23 @@ End</Trend>
         </Kpi>
         <Kpi>
           <ID>KPI 4</ID>
-          <Name>Volume incidents</Name>
+          <Name>Taux de clôture dans le mois</Name>
           <AssociatedMeasureGroupID>Fait Incident</AssociatedMeasureGroupID>
-          <Value>[Measures].[Nombre incidents]</Value>
-          <Goal>IIF([Temps].[Mois].CurrentMember.Level.Ordinal = 0, 60, 10)</Goal>
-          <Status>Case
-  When IsEmpty([Measures].[Nombre incidents]) Then NULL
-  When [Measures].[Nombre incidents] &lt;=
-       IIF([Temps].[Mois].CurrentMember.Level.Ordinal = 0, 60, 10) Then 1
-  When [Measures].[Nombre incidents] &lt;=
-       IIF([Temps].[Mois].CurrentMember.Level.Ordinal = 0, 60, 10) * 1.25 Then 0
-  Else -1
-End</Status>
-          <Trend>Case
-  When IsEmpty([Measures].[Nombre incidents]) Or
-       IsEmpty(([Measures].[Nombre incidents], [Temps].[Mois].CurrentMember.PrevMember)) Then 0
-  When [Measures].[Nombre incidents] &lt;
-       ([Measures].[Nombre incidents], [Temps].[Mois].CurrentMember.PrevMember) Then 1
-  When [Measures].[Nombre incidents] &gt;
-       ([Measures].[Nombre incidents], [Temps].[Mois].CurrentMember.PrevMember) Then -1
-  Else 0
-End</Trend>
+          <Value>[Measures].[Taux clôture %]</Value>
+          <Goal>[Objectif clôture]</Goal>
+          <Status>CASE
+  WHEN IsEmpty(KPIValue("Taux de clôture dans le mois ")) THEN NULL
+  WHEN KPIValue("Taux de clôture dans le mois") &gt;= KPIGoal("Taux de clôture dans le mois") THEN 1
+  ELSE -1
+END</Status>
+          <Trend>CASE
+  WHEN [Date Detection].[Mois].CurrentMember.Level.Ordinal = 0 THEN 0
+  WHEN IsEmpty(KPIValue("Taux de clôture dans le mois")) THEN NULL
+  WHEN IsEmpty((KPIValue("Taux de clôture dans le mois"), [Date Detection].[Mois].CurrentMember.PrevMember)) THEN 0
+  WHEN KPIValue("Taux de clôture dans le mois") &gt; (KPIValue("Taux de clôture dans le mois"), [Date Detection].[Mois].CurrentMember.PrevMember) THEN 1
+  WHEN KPIValue("Taux de clôture dans le mois") = (KPIValue("Taux de clôture dans le mois"), [Date Detection].[Mois].CurrentMember.PrevMember) THEN 0
+  ELSE -1
+END</Trend>
           <TrendGraphic>Standard Arrow</TrendGraphic>
           <StatusGraphic>Traffic Light</StatusGraphic>
         </Kpi>
@@ -2064,7 +2087,7 @@ End</Trend>
           <Name>Taux incidents de gravité élevée</Name>
           <AssociatedMeasureGroupID>Fait Incident</AssociatedMeasureGroupID>
           <Value>[Measures].[Taux gravité élevée]</Value>
-          <Goal>0.15</Goal>
+          <Goal>[Measures].[Objectif gravité élevée]</Goal>
           <Status>CASE
   WHEN IsEmpty(KPIValue("Taux incidents de gravité élevée")) THEN NULL
   WHEN KPIValue("Taux incidents de gravité élevée") &lt;= KPIGoal("Taux incidents de gravité élevée") THEN 1
