@@ -1933,7 +1933,8 @@ CALCULATE;
 CREATE MEMBER CURRENTCUBE.[Measures].[Objectif clôture]
  AS 0.95, 
 FORMAT_STRING = "Percent", 
-VISIBLE = 0 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';   
+VISIBLE = 0 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents'; 
+  
 CREATE MEMBER CURRENTCUBE.[Measures].[Taux clôture %]
  AS CASE WHEN [Measures].[Nombre incidents] = 0 THEN NULL
 ELSE Round(
@@ -1944,7 +1945,8 @@ ELSE Round(
   / [Measures].[Nombre incidents], 4)
 END, 
 FORMAT_STRING = "Percent", 
-VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';            
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';
+            
 CREATE MEMBER CURRENTCUBE.[Measures].[Satisfaction moyenne]
  AS IIF(
     [Measures].[Nombre_Notes] = 0,
@@ -1952,17 +1954,21 @@ CREATE MEMBER CURRENTCUBE.[Measures].[Satisfaction moyenne]
     [Measures].[Note de satisfaction] / [Measures].[Nombre_Notes]
 ), 
 FORMAT_STRING = "#,##0.00", 
-VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Satisfaction';           
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Satisfaction';   
+        
 CREATE MEMBER CURRENTCUBE.[Measures].[Délai moyen de résolution (min)]
  AS IIF([Measures].[Nombre incidents clôturés] = 0, NULL,
         [Measures].[Délai de résolution min] / [Measures].[Nombre incidents clôturés]), 
 FORMAT_STRING = "#,##0.0", 
-VISIBLE = 1 ,  DISPLAY_FOLDER = 'KPIs' ,  ASSOCIATED_MEASURE_GROUP = 'Incidents'  ;  
+VISIBLE = 1 ,  DISPLAY_FOLDER = 'KPIs' ,  ASSOCIATED_MEASURE_GROUP = 'Incidents'  ; 
+ 
 CREATE MEMBER CURRENTCUBE.[Measures].[Nombre incidents clôturés]
- AS Sum([Date Cloture].[Mois].[Mois].Members,
-        [Measures].[Nombre incidents]), 
-FORMAT_STRING = "0", 
-VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';            
+ AS Sum(Except([Date Cloture].[Mois].[Mois].Members,
+               [Date Cloture].[Mois].UnknownMember),
+        [Measures].[Nombre incidents]),
+FORMAT_STRING = "0",
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents'; 
+          
 CREATE MEMBER CURRENTCUBE.[Measures].[Délai de rappel moyen]
  AS IIF(
     [Measures].[Nombre_Delais] = 0,
@@ -1993,14 +1999,22 @@ VISIBLE = 0 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents'; </Text>
           <AssociatedMeasureGroupID>Fait Incident</AssociatedMeasureGroupID>
           <Value>Round([Measures].[Délai moyen de résolution (min)] / 1440, 2)</Value>
           <Goal>CASE
-  WHEN [Gravite].[Id Gravite].CurrentMember IS [Gravite].[Id Gravite].&amp;[1] THEN 2
-  WHEN [Gravite].[Id Gravite].CurrentMember IS [Gravite].[Id Gravite].&amp;[2] THEN 5
-  WHEN [Gravite].[Id Gravite].CurrentMember IS [Gravite].[Id Gravite].&amp;[3] THEN 7
-  ELSE 4
-END</Goal>
+  WHEN [Gravite].[Id Gravite].CurrentMember IS [Gravite].[Id Gravite].&amp;[1] THEN 1.9333
+  WHEN [Gravite].[Id Gravite].CurrentMember IS [Gravite].[Id Gravite].&amp;[2] THEN 7.783
+  WHEN [Gravite].[Id Gravite].CurrentMember IS [Gravite].[Id Gravite].&amp;[3] THEN 3.4204
+  ELSE 4.4408
+END
+</Goal>
           <Status>CASE
   WHEN IsEmpty(KPIValue("Délai de résolution par jours")) THEN NULL
   WHEN KPIValue("Délai de résolution par jours") &lt;= KPIGoal("Délai de résolution par jours") THEN 1
+  WHEN KPIValue("Délai de résolution par jours") &lt;=
+    CASE
+      WHEN [Gravite].[Id Gravite].CurrentMember IS [Gravite].[Id Gravite].&amp;[1] THEN 2.5806
+      WHEN [Gravite].[Id Gravite].CurrentMember IS [Gravite].[Id Gravite].&amp;[2] THEN 8.351
+      WHEN [Gravite].[Id Gravite].CurrentMember IS [Gravite].[Id Gravite].&amp;[3] THEN 6.0949
+      ELSE 5.305
+    END THEN 0
   ELSE -1
 END</Status>
           <Trend>CASE
@@ -2065,10 +2079,11 @@ End</Trend>
           <Name>Taux de clôture dans le mois</Name>
           <AssociatedMeasureGroupID>Fait Incident</AssociatedMeasureGroupID>
           <Value>[Measures].[Taux clôture %]</Value>
-          <Goal>[Objectif clôture]</Goal>
+          <Goal>0.8571</Goal>
           <Status>CASE
-  WHEN IsEmpty(KPIValue("Taux de clôture dans le mois ")) THEN NULL
+  WHEN IsEmpty(KPIValue("Taux de clôture dans le mois")) THEN NULL
   WHEN KPIValue("Taux de clôture dans le mois") &gt;= KPIGoal("Taux de clôture dans le mois") THEN 1
+  WHEN KPIValue("Taux de clôture dans le mois") &gt;= 0.8377 THEN 0
   ELSE -1
 END</Status>
           <Trend>CASE
@@ -2087,11 +2102,11 @@ END</Trend>
           <Name>Taux incidents de gravité élevée</Name>
           <AssociatedMeasureGroupID>Fait Incident</AssociatedMeasureGroupID>
           <Value>[Measures].[Taux gravité élevée]</Value>
-          <Goal>[Measures].[Objectif gravité élevée]</Goal>
+          <Goal>0.2222222222</Goal>
           <Status>CASE
   WHEN IsEmpty(KPIValue("Taux incidents de gravité élevée")) THEN NULL
   WHEN KPIValue("Taux incidents de gravité élevée") &lt;= KPIGoal("Taux incidents de gravité élevée") THEN 1
-  WHEN KPIValue("Taux incidents de gravité élevée") &lt;= KPIGoal("Taux incidents de gravité élevée") * 1.25 THEN 0
+  WHEN KPIValue("Taux incidents de gravité élevée") &lt;= 0.3247 THEN 0
   ELSE -1
 END</Status>
           <Trend>CASE
