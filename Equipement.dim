@@ -1,4 +1,4 @@
-﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="cf29a043-2066-4791-8277-2f922d5d295c" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="b7aec06c-a8dd-49da-bc0b-3d8a6f1c1a73" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
   <ID>Dim Equipement</ID>
   <Name>Equipement</Name>
   <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
@@ -89,39 +89,39 @@
   </Annotations>
   <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
   <State>Unprocessed</State>
-  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="005602e7-d9b0-477f-b306-b3d84c16b5f5">
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="b7edc085-2d6b-44f4-b855-34f8d9eee8fd">
     <DataSourceViewID>Vue_Incidents</DataSourceViewID>
   </Source>
-  <ErrorConfiguration dwd:design-time-name="5f7c8c43-4caa-40ed-bf98-279395eddf10">
+  <ErrorConfiguration dwd:design-time-name="bdaf32e8-1fb7-48cd-8573-bc323842507a">
     <KeyNotFound>ReportAndStop</KeyNotFound>
     <KeyDuplicate>ReportAndStop</KeyDuplicate>
     <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
   </ErrorConfiguration>
   <CurrentStorageMode>Molap</CurrentStorageMode>
   <Attributes>
-    <Attribute dwd:design-time-name="78ca42ec-6c35-412b-ac51-c338a1e98c96">
+    <Attribute dwd:design-time-name="35433d54-0acc-4519-8699-c4c754721046">
       <ID>Id Equipement</ID>
-      <Name>Id Equipement</Name>
+      <Name>Nom Equipement</Name>
       <Usage>Key</Usage>
       <KeyColumns>
-        <KeyColumn dwd:design-time-name="ed83d9f7-acda-4daa-91ab-764c2e4755ff">
+        <KeyColumn dwd:design-time-name="2376d339-297a-4de5-a9eb-39c9930d64ac">
           <DataType>Integer</DataType>
-          <Source xsi:type="ColumnBinding" dwd:design-time-name="a4cdf26d-8a2d-4c94-84b9-403f7f82e20f">
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c0bb312d-fbe5-4992-83b6-d7b5252de78c">
             <TableID>dbo_Dim_Equipement</TableID>
             <ColumnID>id_equipement</ColumnID>
           </Source>
         </KeyColumn>
       </KeyColumns>
-      <NameColumn dwd:design-time-name="ab07289e-6629-4d7e-9c4c-3832c9566c03">
+      <NameColumn dwd:design-time-name="6e7932ef-8712-4c8b-bbef-263ec3aa6b45">
         <DataType>WChar</DataType>
         <DataSize>100</DataSize>
-        <Source xsi:type="ColumnBinding" dwd:design-time-name="92df326c-782c-47f1-8688-2acb3ef8f28f">
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="73f5e938-f6f9-448e-b2f1-83db04c31180">
           <TableID>dbo_Dim_Equipement</TableID>
           <ColumnID>nom_equipement</ColumnID>
         </Source>
       </NameColumn>
       <AttributeRelationships>
-        <AttributeRelationship dwd:design-time-name="32f1c12f-ec5c-44a8-b452-98b9c59dbac4">
+        <AttributeRelationship dwd:design-time-name="3d72707a-1c18-472d-926d-25624c52bdca">
           <AttributeID>Type Equipement</AttributeID>
           <Name>Type Equipement</Name>
         </AttributeRelationship>
@@ -130,14 +130,14 @@
       <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
       <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
     </Attribute>
-    <Attribute dwd:design-time-name="6fce2ce7-efa1-4ffe-adb1-1a01a30f962c">
+    <Attribute dwd:design-time-name="2a40d8ac-c3fa-4dda-97ff-d82f5326e1f7">
       <ID>Type Equipement</ID>
       <Name>Type Equipement</Name>
       <KeyColumns>
-        <KeyColumn dwd:design-time-name="c9ca18a5-cd32-4a8d-9b8c-6c01d84ec540">
+        <KeyColumn dwd:design-time-name="555d099c-4553-4d67-8ff6-1f880739e05f">
           <DataType>WChar</DataType>
           <DataSize>50</DataSize>
-          <Source xsi:type="ColumnBinding" dwd:design-time-name="bdd428f3-a066-4fdc-a0df-ebc8aa17713e">
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="9b4d7b6a-b478-4871-a10f-7453ffdfe4d4">
             <TableID>dbo_Dim_Equipement</TableID>
             <ColumnID>type_equipement</ColumnID>
           </Source>
@@ -149,16 +149,16 @@
     </Attribute>
   </Attributes>
   <Hierarchies>
-    <Hierarchy dwd:design-time-name="5d21103c-ab5d-44dc-8176-08b4fab67f4f">
+    <Hierarchy dwd:design-time-name="938e10b8-786e-4999-b7e5-a6c6c21528a2">
       <ID>Hiérarchie</ID>
       <Name>Equipement par type</Name>
       <Levels>
-        <Level dwd:design-time-name="8a3798bc-4477-46a4-b967-f56a60d9732e">
+        <Level dwd:design-time-name="a6f602f0-24de-416a-a6b6-4d490a87981b">
           <ID>Type Equipement</ID>
           <Name>Type Equipement</Name>
           <SourceAttributeID>Type Equipement</SourceAttributeID>
         </Level>
-        <Level dwd:design-time-name="959fc044-0bc8-4a3d-8912-66eb99418e5f">
+        <Level dwd:design-time-name="de1f6a9e-c86c-4ac6-ba5b-7d1952bf7e17">
           <ID>Id Equipement</ID>
           <Name>Id Equipement</Name>
           <SourceAttributeID>Id Equipement</SourceAttributeID>

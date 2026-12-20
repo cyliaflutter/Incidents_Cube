@@ -13,9 +13,6 @@
     </DataSources>
     <Dimensions>
       <Dimension>
-        <ID>Dim Temps</ID>
-      </Dimension>
-      <Dimension>
         <ID>Dim Site</ID>
       </Dimension>
       <Dimension>
@@ -26,6 +23,9 @@
       </Dimension>
       <Dimension>
         <ID>Dim Gravite</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Temps</ID>
       </Dimension>
       <Dimension>
         <ID>Dim Equipement</ID>
