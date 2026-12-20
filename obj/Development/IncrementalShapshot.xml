@@ -8,7 +8,7 @@
     <TransactionalDeployment>false</TransactionalDeployment>
     <PartitionDeployment>DeployPartitions</PartitionDeployment>
     <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
-    <ProcessingOption>Default</ProcessingOption>
+    <ProcessingOption>Full</ProcessingOption>
     <OutputScript></OutputScript>
     <ImpactAnalysisFile></ImpactAnalysisFile>
     <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
@@ -19,7 +19,7 @@
     <ObjectSnapshots>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
-        <TimeStamp>FXtVPdA6vP8dTeK8izLJ2n13w98=12/18/2026 3:01:10 PM12/18/2026 11:47:49 AM</TimeStamp>
+        <TimeStamp>rZSeoVQ8tARoSRJFglfoMX2D0XM=12/20/2026 5:11:37 PM12/18/2026 11:47:49 AM</TimeStamp>
         <ID>
           <String>Incidents_DW</String>
         </ID>
@@ -68,14 +68,14 @@
       </ObjectSnapshot>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.Dimension</Type>
-        <TimeStamp>qoJyWPZe/6L2FytRaLZqxWrpNZg=12/18/2026 12:15:14 PM12/18/2026 11:47:49 AM</TimeStamp>
+        <TimeStamp>5CUU2/c3CT6cJrTHgsa3xsN3KLs=12/20/2026 5:40:41 PM12/18/2026 11:47:49 AM</TimeStamp>
         <ID>
           <String>Dim Equipement</String>
         </ID>
       </ObjectSnapshot>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.Cube</Type>
-        <TimeStamp>TOwNeu8FarJ2gfRG/c7vhTEJAMs=12/20/2026 4:00:57 PM12/18/2026 11:47:49 AMA1SNqvm21GIydjyBDubp06hoxug=12/18/2026 11:47:49 AM12/18/2026 11:47:49 AM</TimeStamp>
+        <TimeStamp>yuAIGQ5Da42rni6aEVvnz6cqXUk=12/20/2026 5:24:54 PM12/18/2026 11:47:49 AMA1SNqvm21GIydjyBDubp06hoxug=12/18/2026 11:47:49 AM12/18/2026 11:47:49 AM</TimeStamp>
         <ID>
           <String>Cube_Incidents</String>
         </ID>
@@ -92,5 +92,5 @@
   </Snapshot>
   <AssemblyLocations />
   <ProcessingComplete>true</ProcessingComplete>
-  <LastDeployed>2026-12-20T15:01:13.4Z</LastDeployed>
+  <LastDeployed>2026-12-20T16:40:53.733333Z</LastDeployed>
 </DeploymentSnapshot>
